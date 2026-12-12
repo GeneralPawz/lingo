@@ -1,0 +1,182 @@
+[
+  {
+    "lesson": "çay",
+    "story": "Günaydın! Ben Ece. Sen kimsin?",
+    "grammar": "Bu su ___?"
+  },
+  {
+    "lesson": "Günaydın",
+    "story": "Merhaba! Çay mı? Evet, teşekkürler!",
+    "grammar": "Bu kahve ___?"
+  },
+  {
+    "lesson": "Hoşça kal",
+    "story": "İyi akşamlar! Hoşça kal! Güle güle!",
+    "grammar": "İyi ___?"
+  },
+  {
+    "lesson": "Ben",
+    "story": "Ben Ali. Öğrenciyim. Sen de öğrencisin!",
+    "grammar": "Ben doktor___."
+  },
+  {
+    "lesson": "öğrenciyim",
+    "story": "O kim? O Ece. Öğretmen.",
+    "grammar": "Sen öğrenci___."
+  },
+  {
+    "lesson": "öğrencisin",
+    "story": "Ben doktorum. Sen öğretmensin. Biz arkadaşız.",
+    "grammar": "Ben öğretmen ___."
+  },
+  {
+    "lesson": "Bu",
+    "story": "Bu ne? Bu kitap. Şu defter.",
+    "grammar": "Çocuk___ parkta."
+  },
+  {
+    "lesson": "kitaplar",
+    "story": "İki kalem. Kalemler mavi. Defter beyaz.",
+    "grammar": "Göz___ mavi."
+  },
+  {
+    "lesson": "kalemler",
+    "story": "Şu kitaplar yeni. Bu kitap eski. Ama güzel!",
+    "grammar": "İki ___ var."
+  },
+  {
+    "lesson": "evde",
+    "story": "Evde bir kedi var. Kedi nerede? Masanın altında!",
+    "grammar": "Ali okul___."
+  },
+  {
+    "lesson": "var",
+    "story": "Kitap masanın üstünde. Kalem nerede? Masanın yanında.",
+    "grammar": "Ece iş___."
+  },
+  {
+    "lesson": "masanın altında",
+    "story": "Evde çay yok. Su var. Su masanın üstünde.",
+    "grammar": "Evde su ___."
+  },
+  {
+    "lesson": "annem",
+    "story": "Bu annem. Annem doktor. Bu babam. Babam öğretmen.",
+    "grammar": "Baba___ evde."
+  },
+  {
+    "lesson": "baban",
+    "story": "Baban nerede? Evde. Annen de evde mi? Evet!",
+    "grammar": "Senin ev___ nerede?"
+  },
+  {
+    "lesson": "Ali’nin annesi",
+    "story": "Ali’nin annesi nerede? Evde yok. Okulda!",
+    "grammar": "Ali’nin anne___ burada."
+  },
+  {
+    "lesson": "kalkıyorum",
+    "story": "Sabah erken kalkıyorum. Çay içiyorum. Okula gidiyorum.",
+    "grammar": "Çay iç___."
+  },
+  {
+    "lesson": "içiyorum",
+    "story": "Ali geliyor. Ece gelmiyor. Ece evde.",
+    "grammar": "Ali gel___."
+  },
+  {
+    "lesson": "gelmiyor",
+    "story": "Şimdi evdeyim. Kitap okuyorum. Kedi uyuyor.",
+    "grammar": "Şimdi eve ___."
+  },
+  {
+    "lesson": "elmayı",
+    "story": "Bir kilo elma istiyorum. Başka? Su lütfen.",
+    "grammar": "Elma___ istiyorum."
+  },
+  {
+    "lesson": "bir kilo elma",
+    "story": "Bu elma kırmızı. Elmayı alıyorum. Teşekkürler!",
+    "grammar": "___ okuyorum."
+  },
+  {
+    "lesson": "istiyorum",
+    "story": "Çay ne kadar? On lira. İki çay lütfen!",
+    "grammar": "Bir kilo ___ alıyorum."
+  },
+  {
+    "lesson": "parka",
+    "story": "Evden çıkıyorum. Parka gidiyorum. Ali parkta.",
+    "grammar": "Okul___ gidiyorum."
+  },
+  {
+    "lesson": "evden",
+    "story": "Okul nerede? Düz git. Sağa dön. İşte okul!",
+    "grammar": "Park___ bir kedi var."
+  },
+  {
+    "lesson": "sağa dön",
+    "story": "Ali okuldan geliyor. Ben eve gidiyorum. Güle güle!",
+    "grammar": "Oda___ çıkıyorum."
+  },
+  {
+    "lesson": "başım",
+    "story": "Başım ağrıyor. Su içiyorum. Şimdi iyiyim.",
+    "grammar": "Göz___ ağrıyor."
+  },
+  {
+    "lesson": "elim ağrıyor",
+    "story": "Elim ağrıyor. Hangi el? Sağ el.",
+    "grammar": "Başım ___."
+  },
+  {
+    "lesson": "saçım uzun",
+    "story": "Saçım uzun. Annemin saçı kısa. İkimiz de mutluyuz.",
+    "grammar": "___ uzun."
+  },
+  {
+    "lesson": "geldim",
+    "story": "Dün parka gittim. Ali geldi. Çay içtik.",
+    "grammar": "Dün git___."
+  },
+  {
+    "lesson": "gittim",
+    "story": "Eve geldim. Kedi yoktu. Kedi neredeydi? Masanın altında!",
+    "grammar": "Çay iç___."
+  },
+  {
+    "lesson": "içtik",
+    "story": "Sabah erken kalktım. Kitap okudum. Sonra uyudum.",
+    "grammar": "Dün ___ mi?"
+  },
+  {
+    "lesson": "gelecek",
+    "story": "Yarın Ankara’ya gideceğim. Ali de gelecek. Gezeceğiz!",
+    "grammar": "Yarın gel___."
+  },
+  {
+    "lesson": "gideceğim",
+    "story": "Sabah erken kalkacağım. Otobüse bineceğim. Sonra uyuyacağım.",
+    "grammar": "Sen kitap oku___."
+  },
+  {
+    "lesson": "gezeceğiz",
+    "story": "Ece gelecek mi? Evet! Birlikte çay içeceğiz.",
+    "grammar": "Yarın Ankara’ya ___."
+  },
+  {
+    "lesson": "içerim",
+    "story": "Her sabah çay içerim. Kahve içmem. Ya sen?",
+    "grammar": "Her sabah erken kalk___."
+  },
+  {
+    "lesson": "içmem",
+    "story": "Kahve sever misin? Evet, severim. Ama şimdi çay istiyorum.",
+    "grammar": "Ben kahve iç___."
+  },
+  {
+    "lesson": "sever misin",
+    "story": "Ali erken kalkar. Ben geç kalkarım. Birlikte kahvaltı yaparız.",
+    "grammar": "Çay sever ___?"
+  }
+]

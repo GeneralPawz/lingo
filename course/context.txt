@@ -1,0 +1,33 @@
+2|çay|tea (offered as a drink)|Tee (als Angebot)
+3|iyi|good (in a greeting)|gut (im Gruß)
+4|de|too|auch
+5|o|she|sie
+5|öğretmen|teacher|Lehrerin
+6|öğretmensin|you are a teacher|du bist Lehrerin
+10|bir|a|eine
+13|doktor|doctor|Ärztin
+13|öğretmen|teacher|Lehrer
+14|de|too|auch
+15|annesi|his mother|seine Mutter
+17|geliyor|he is coming|er kommt
+17|gelmiyor|she isn’t coming|sie kommt nicht
+18|okuyorum|I’m reading|ich lese gerade
+19|bir|one|ein
+19|istiyorum|I’d like|ich möchte
+20|alıyorum|I’ll take it|ich nehme ihn
+21|ne kadar|how much|wie viel
+23|dön|turn|bieg ab
+23|işte|there it is|da ist sie
+24|geliyor|he is coming|er kommt
+26|hangi|which|welche
+27|saçı|her hair|ihr Haar
+27|de|both (with ikimiz)|beide (mit ikimiz)
+28|geldi|he came|er kam
+29|yoktu|was missing|fehlte
+31|de|too|auch
+31|gelecek|he’ll come|er wird kommen
+33|gelecek|will she come (with mi)|kommt sie (mit mi)
+34|ya sen|what about you|und du
+35|sever misin|do you like|magst du
+36|kalkar|he gets up|er steht auf
+36|kahvaltı yaparız|we have breakfast|wir frühstücken

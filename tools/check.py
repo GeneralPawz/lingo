@@ -3,7 +3,9 @@ import json,sys,re
 from pathlib import Path
 base=Path(__file__).resolve().parents[1]
 def read(name):
-    return (base/'course'/name).with_suffix('.txt').read_text(encoding='utf8').strip()
+    value=(base/'course'/name).with_suffix('.txt').read_text(encoding='utf8').strip()
+    assert '\ufffd' not in value and '\x00' not in value,name
+    return value
 def norm(s):
     return s.translate(str.maketrans('Iİ','ıi')).lower()
 words={}
@@ -12,6 +14,8 @@ def add(entry):
     assert len(fields) in (3,4) and all(field.strip() for field in fields),entry
     tr,en,de,*parts=fields
     key=norm(tr)
+    if key in words:
+        assert words[key][1:]==[en,de,parts[0] if parts else ''],(key,words[key],fields)
     words.setdefault(key,[tr,en,de,parts[0] if parts else ''])
     return key
 units=[]
@@ -49,6 +53,14 @@ for tr,en,de,parts in words.values():
         assert norm(parts.split('+')[0].split('>')[0]) in words,tr
 checks=[]
 stories=[s for u in units for s in u['stories']]
+context=[{} for _ in stories]
+for row in read('context').splitlines():
+    number,tr,en,de=row.split('|')
+    index=int(number)-1
+    assert 0<=index<len(stories) and en.strip() and de.strip(),row
+    tokens=' '.join(norm(token.strip('.,?!')) for token in stories[index][0].split())
+    assert f' {norm(tr)} ' in f' {tokens} ' and norm(tr) not in context[index],row
+    context[index][norm(tr)]=[en,de]
 for story,line in zip(stories,read('comprehension').splitlines(),strict=True):
     correct,number,en,de=line.split('|')
     assert correct in ('0','1') and en.strip() and de.strip(),line
@@ -87,7 +99,14 @@ def grammar_topic(block,unit):
 
 grammar=[grammar_topic(block,unit) for block,unit in zip(read('grammar').split('\n#\n'),units,strict=True)]
 assert len(grammar)==len(units)
-pack=dict(version=1,units=units,words=words,scenes=scenes,grammar=grammar,checks=checks)
+# Existing Room snapshots and JSON backups store these offsets. Fail before
+# publishing a change that would map old progress onto different material.
+references=[dict(lesson=l[4],story=s[0],grammar=q['prompt'])
+            for u,g in zip(units,grammar,strict=True)
+            for l,s,q in zip(u['lessons'],u['stories'],g['questions'],strict=True)]
+saved=json.loads((base/'course/progress-v1.json').read_text(encoding='utf8'))
+assert references==saved,'Progress references changed. Migrate saved progress before changing the v1 mapping.'
+pack=dict(version=1,units=units,words=words,scenes=scenes,grammar=grammar,checks=checks,context=context)
 output=base/'app/src/main/assets/tr.json'
 content=json.dumps(pack,ensure_ascii=False,indent=1)+'\n'
 if '--write' in sys.argv:output.write_text(content,encoding='utf8')

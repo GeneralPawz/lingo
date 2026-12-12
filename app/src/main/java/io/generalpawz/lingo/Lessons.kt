@@ -98,7 +98,7 @@ fun Study.Entry(word: Word, example: String) {
             Text(t("Stem", "Stamm") + " · " + word.root + (base?.let { " · " + it.meaning(german) } ?: ""))
         }
         Button({ save(word, example) }) {
-            Text(if (p.cards.any { it.id == word.root }) t("Save example", "Beispiel speichern")
+            Text(if (p.savedForm(word) != null) t("Save example", "Beispiel speichern")
                  else t("Save card", "Karte speichern"))
         }
     }
@@ -132,7 +132,7 @@ fun Study.LessonQuestion(word: Word, options: List<Word>, onResult: (Boolean) ->
 fun Study.Learn(reviewLesson: Boolean, read: () -> Unit) {
     var mode by rememberSaveable { mutableIntStateOf(if (reviewLesson) 1 else 0) }
     val tabs = listOf(t("Grammar", "Grammatik"), t("Lessons", "Lektionen"), t("Words", "Wörter"))
-    TabRow(selectedTabIndex = mode, containerColor = Color.Transparent) {
+    ScrollableTabRow(selectedTabIndex = mode, containerColor = Color.Transparent, edgePadding = 0.dp) {
         tabs.forEachIndexed { index, label ->
             Tab(mode == index, { mode = index }, text = { Text(label) })
         }

@@ -5,6 +5,16 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class StudyTest {
+    @Test fun relatedWordFormsKeepIndependentSchedulesAcrossUpgrade() {
+        val old = Card("gel", "geldim", "I came", "ich kam").review(4,DAY)
+        val past = Word("geldim","I came","ich kam","gel+di+m")
+        val present = Word("geliyor","is coming","kommt","gel+iyor")
+        val state = Progress().put(old).saveForm(past,"Eve geldim.").saveForm(present,"Ali geliyor.")
+        assertEquals(2, state.cards.size)
+        assertEquals(old.memory, state.savedForm(past)?.memory)
+        assertEquals(Memory(), state.savedForm(present)?.memory)
+        assertEquals(state, state.saveForm(present,"Ali geliyor."))
+    }
     @Test fun grammarResumesRetriesAndReadsOldBackups() {
         val old = parseBackup("""{"version":1,"german":true,"progress":{"unit":1,"completed":[3]}}""")
         val original = old.progress
