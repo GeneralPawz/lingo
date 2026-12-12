@@ -1,0 +1,1997 @@
+{
+ "version": 1,
+ "units": [
+  {
+   "title": [
+    "Greetings",
+    "Begrüßung"
+   ],
+   "lessons": [
+    [
+     "Sounds",
+     "Laute",
+     "ç sounds like ch in teaCH. ş sounds like sh. Read çay slowly.",
+     "ç klingt wie tsch, ş wie sch. Lies çay langsam.",
+     "çay"
+    ],
+    [
+     "Greetings",
+     "Grüße",
+     "Use günaydın in the morning. Merhaba works throughout the day.",
+     "Morgens sagt man günaydın. Merhaba passt den ganzen Tag.",
+     "Günaydın"
+    ],
+    [
+     "Farewell",
+     "Abschied",
+     "The person leaving says hoşça kal to a friend. The one staying says güle güle.",
+     "Wer geht, sagt zu einem Freund hoşça kal. Wer bleibt, sagt güle güle.",
+     "Hoşça kal"
+    ]
+   ],
+   "stories": [
+    [
+     "Günaydın! Ben Ece. Sen kimsin?",
+     "Good morning! I'm Ece. Who are you?",
+     "Guten Morgen! Ich bin Ece. Wer bist du?"
+    ],
+    [
+     "Merhaba! Çay mı? Evet, teşekkürler!",
+     "Hello! Tea? Yes, thanks!",
+     "Hallo! Tee? Ja, danke!"
+    ],
+    [
+     "İyi akşamlar! Hoşça kal! Güle güle!",
+     "Good evening! Goodbye! Bye!",
+     "Guten Abend! Mach’s gut! Tschüss!"
+    ]
+   ],
+   "words": [
+    "günaydın",
+    "ben",
+    "ece",
+    "sen",
+    "kimsin",
+    "merhaba",
+    "çay",
+    "mı",
+    "evet",
+    "teşekkürler",
+    "iyi",
+    "akşamlar",
+    "hoşça",
+    "kal",
+    "güle"
+   ]
+  },
+  {
+   "title": [
+    "Introductions",
+    "Vorstellung"
+   ],
+   "lessons": [
+    [
+     "Pronouns",
+     "Pronomen",
+     "Ben means I, sen means you. O covers he, she and it.",
+     "Ben heißt ich, sen heißt du. O steht für er, sie und es.",
+     "Ben"
+    ],
+    [
+     "I am",
+     "Ich bin",
+     "Attach -ım, -im, -um or -üm to a noun. Insert y after a vowel.",
+     "Hänge -ım, -im, -um oder -üm an ein Nomen. Nach Vokalen füge y ein.",
+     "öğrenciyim"
+    ],
+    [
+     "You are",
+     "Du bist",
+     "Use -sin after e or i. The ending already tells us who is meant.",
+     "Nach e oder i folgt -sin. Die Endung zeigt schon, wer gemeint ist.",
+     "öğrencisin"
+    ]
+   ],
+   "stories": [
+    [
+     "Ben Ali. Öğrenciyim. Sen de öğrencisin!",
+     "I'm Ali. I'm a student. You're a student too!",
+     "Ich bin Ali. Ich bin Student. Du studierst auch!"
+    ],
+    [
+     "O kim? O Ece. Öğretmen.",
+     "Who is she? She’s Ece. A teacher.",
+     "Wer ist sie? Das ist Ece. Lehrerin."
+    ],
+    [
+     "Ben doktorum. Sen öğretmensin. Biz arkadaşız.",
+     "I’m a doctor. You’re a teacher. We’re friends.",
+     "Ich bin Arzt. Du bist Lehrerin. Wir sind befreundet."
+    ]
+   ],
+   "words": [
+    "ali",
+    "öğrenciyim",
+    "de",
+    "öğrencisin",
+    "o",
+    "kim",
+    "öğretmen",
+    "doktorum",
+    "öğretmensin",
+    "biz",
+    "arkadaşız"
+   ]
+  },
+  {
+   "title": [
+    "Everyday objects",
+    "Alltagsdinge"
+   ],
+   "lessons": [
+    [
+     "Near and far",
+     "Nähe und Ferne",
+     "Point to something close with bu. Şu draws attention to something over there.",
+     "Bu zeigt auf etwas Nahes. Şu lenkt den Blick auf etwas dort.",
+     "Bu"
+    ],
+    [
+     "Back vowels",
+     "Hintere Vokale",
+     "After a, ı, o or u the plural is -lar. Listen to kitap becoming kitaplar.",
+     "Nach a, ı, o oder u lautet der Plural -lar. Aus kitap wird kitaplar.",
+     "kitaplar"
+    ],
+    [
+     "Front vowels",
+     "Vordere Vokale",
+     "After e, i, ö or ü choose -ler. After a number keep the noun singular.",
+     "Nach e, i, ö oder ü wähle -ler. Nach Zahlen bleibt das Nomen im Singular.",
+     "kalemler"
+    ]
+   ],
+   "stories": [
+    [
+     "Bu ne? Bu kitap. Şu defter.",
+     "What’s this? This is a book. That’s a notebook.",
+     "Was ist das? Das ist ein Buch. Dort ist ein Heft."
+    ],
+    [
+     "İki kalem. Kalemler mavi. Defter beyaz.",
+     "Two pens. The pens are blue. The notebook is white.",
+     "Zwei Stifte. Die Stifte sind blau. Das Heft ist weiß."
+    ],
+    [
+     "Şu kitaplar yeni. Bu kitap eski. Ama güzel!",
+     "Those books are new. This book is old. But beautiful!",
+     "Die Bücher dort sind neu. Dieses Buch ist alt. Aber schön!"
+    ]
+   ],
+   "words": [
+    "bu",
+    "ne",
+    "kitap",
+    "şu",
+    "defter",
+    "iki",
+    "kalem",
+    "kalemler",
+    "mavi",
+    "beyaz",
+    "kitaplar",
+    "yeni",
+    "eski",
+    "ama",
+    "güzel"
+   ]
+  },
+  {
+   "title": [
+    "At home",
+    "Zu Hause"
+   ],
+   "lessons": [
+    [
+     "Location",
+     "Ort",
+     "Add -da or -de to say where something is. After ç f h k p s ş t use -ta or -te.",
+     "-da oder -de gibt den Ort an. Nach ç f h k p s ş t steht -ta oder -te.",
+     "evde"
+    ],
+    [
+     "Existence",
+     "Vorhandensein",
+     "End with var for something present or yok for something absent.",
+     "Var am Ende heißt es gibt, yok heißt es gibt kein.",
+     "var"
+    ],
+    [
+     "Under the table",
+     "Unter dem Tisch",
+     "Mark the table as possessor with -nın. Alt + ı + n + da names the space underneath it.",
+     "-nın kennzeichnet den Besitzer. Alt + ı + n + da benennt den Raum darunter.",
+     "masanın altında"
+    ]
+   ],
+   "stories": [
+    [
+     "Evde bir kedi var. Kedi nerede? Masanın altında!",
+     "There’s a cat at home. Where’s the cat? Under the table!",
+     "Zu Hause ist eine Katze. Wo ist sie? Unter dem Tisch!"
+    ],
+    [
+     "Kitap masanın üstünde. Kalem nerede? Masanın yanında.",
+     "The book is on the table. Where’s the pen? Beside the table.",
+     "Das Buch liegt auf dem Tisch. Wo ist der Stift? Neben dem Tisch."
+    ],
+    [
+     "Evde çay yok. Su var. Su masanın üstünde.",
+     "There’s no tea at home. There’s water. It’s on the table.",
+     "Zu Hause gibt es keinen Tee. Es gibt Wasser. Es steht auf dem Tisch."
+    ]
+   ],
+   "words": [
+    "evde",
+    "bir",
+    "kedi",
+    "var",
+    "nerede",
+    "masanın",
+    "altında",
+    "üstünde",
+    "yanında",
+    "yok",
+    "su",
+    "arkasında",
+    "önünde"
+   ]
+  },
+  {
+   "title": [
+    "Family",
+    "Familie"
+   ],
+   "lessons": [
+    [
+     "My family",
+     "Meine Familie",
+     "Add -m after a vowel for my. After consonants add a matching vowel before m.",
+     "Für mein folgt auf einen Vokal -m. Nach Konsonanten steht davor ein passender Vokal.",
+     "annem"
+    ],
+    [
+     "Your family",
+     "Deine Familie",
+     "Use -n after a vowel for your. Compare babam and baban.",
+     "Nach einem Vokal bedeutet -n dein. Vergleiche babam und baban.",
+     "baban"
+    ],
+    [
+     "Whose?",
+     "Wessen?",
+     "Mark both owner and possession. Ali takes -nin and anne takes -si.",
+     "Markiere Besitzer und Besitz. Ali bekommt -nin und anne bekommt -si.",
+     "Ali’nin annesi"
+    ]
+   ],
+   "stories": [
+    [
+     "Bu annem. Annem doktor. Bu babam. Babam öğretmen.",
+     "This is my mum. She’s a doctor. This is my dad. He’s a teacher.",
+     "Das ist meine Mutter. Sie ist Ärztin. Das ist mein Vater. Er ist Lehrer."
+    ],
+    [
+     "Baban nerede? Evde. Annen de evde mi? Evet!",
+     "Where’s your dad? At home. Is your mum home too? Yes!",
+     "Wo ist dein Vater? Zu Hause. Ist deine Mutter auch da? Ja!"
+    ],
+    [
+     "Ali’nin annesi nerede? Evde yok. Okulda!",
+     "Where’s Ali’s mother? She isn’t home. At school!",
+     "Wo ist Alis Mutter? Sie ist nicht zu Hause. In der Schule!"
+    ]
+   ],
+   "words": [
+    "annem",
+    "doktor",
+    "babam",
+    "baban",
+    "annen",
+    "mi",
+    "ali’nin",
+    "annesi",
+    "okulda"
+   ]
+  },
+  {
+   "title": [
+    "Daily routines",
+    "Tagesablauf"
+   ],
+   "lessons": [
+    [
+     "In progress",
+     "Verlauf",
+     "Put -ıyor, -iyor, -uyor or -üyor after a consonant stem for an ongoing action.",
+     "Für laufende Handlungen folgt auf einen Konsonanten -ıyor, -iyor, -uyor oder -üyor.",
+     "kalkıyorum"
+    ],
+    [
+     "Ongoing actions",
+     "Laufende Handlungen",
+     "Use -um after -yor for I. Ben is optional.",
+     "Nach -yor steht -um für ich. Ben kann entfallen.",
+     "içiyorum"
+    ],
+    [
+     "Negative",
+     "Verneinung",
+     "Place the negative m before the vowel of -iyor. Compare geliyor and gelmiyor.",
+     "Setze das verneinende m vor den Vokal von -iyor. Vergleiche geliyor und gelmiyor.",
+     "gelmiyor"
+    ]
+   ],
+   "stories": [
+    [
+     "Sabah erken kalkıyorum. Çay içiyorum. Okula gidiyorum.",
+     "I get up early in the morning. I drink tea. I go to school.",
+     "Morgens stehe ich früh auf. Ich trinke Tee. Ich gehe zur Schule."
+    ],
+    [
+     "Ali geliyor. Ece gelmiyor. Ece evde.",
+     "Ali is coming. Ece isn’t coming. She’s home.",
+     "Ali kommt. Ece kommt nicht. Sie ist zu Hause."
+    ],
+    [
+     "Şimdi evdeyim. Kitap okuyorum. Kedi uyuyor.",
+     "Now I’m home. I’m reading a book. The cat is sleeping.",
+     "Jetzt bin ich zu Hause. Ich lese ein Buch. Die Katze schläft."
+    ]
+   ],
+   "words": [
+    "sabah",
+    "erken",
+    "kalkıyorum",
+    "içiyorum",
+    "okula",
+    "gidiyorum",
+    "geliyor",
+    "gelmiyor",
+    "şimdi",
+    "evdeyim",
+    "okuyorum",
+    "uyuyor"
+   ]
+  },
+  {
+   "title": [
+    "Food and shopping",
+    "Einkaufen"
+   ],
+   "lessons": [
+    [
+     "A specific object",
+     "Bestimmtes Objekt",
+     "Mark a specific direct object with -ı, -i, -u or -ü. Use y after vowels.",
+     "Ein bestimmtes direktes Objekt erhält -ı, -i, -u oder -ü. Nach Vokalen steht davor y.",
+     "elmayı"
+    ],
+    [
+     "Quantity",
+     "Menge",
+     "Use a singular noun after a measure. Bir kilo elma means a kilo of apples.",
+     "Nach einer Maßeinheit steht der Singular. Bir kilo elma heißt ein Kilo Äpfel.",
+     "bir kilo elma"
+    ],
+    [
+     "Requests",
+     "Bitten",
+     "Add lütfen to soften a request. Put the object before istiyorum.",
+     "Lütfen macht eine Bitte höflicher. Das Objekt steht vor istiyorum.",
+     "istiyorum"
+    ]
+   ],
+   "stories": [
+    [
+     "Bir kilo elma istiyorum. Başka? Su lütfen.",
+     "I’d like a kilo of apples. Anything else? Water please.",
+     "Ich möchte ein Kilo Äpfel. Sonst noch etwas? Wasser bitte."
+    ],
+    [
+     "Bu elma kırmızı. Elmayı alıyorum. Teşekkürler!",
+     "This apple is red. I’ll take it. Thanks!",
+     "Dieser Apfel ist rot. Ich nehme ihn. Danke!"
+    ],
+    [
+     "Çay ne kadar? On lira. İki çay lütfen!",
+     "How much is tea? Ten lira. Two teas please!",
+     "Was kostet der Tee? Zehn Lira. Zwei Tee bitte!"
+    ]
+   ],
+   "words": [
+    "kilo",
+    "elma",
+    "istiyorum",
+    "başka",
+    "lütfen",
+    "kırmızı",
+    "elmayı",
+    "alıyorum",
+    "kadar",
+    "on",
+    "lira"
+   ]
+  },
+  {
+   "title": [
+    "Around town",
+    "Unterwegs"
+   ],
+   "lessons": [
+    [
+     "Destination",
+     "Ziel",
+     "Add -a or -e for a destination. Use y between vowels.",
+     "Für ein Ziel steht -a oder -e. Zwischen Vokalen steht y.",
+     "parka"
+    ],
+    [
+     "Origin",
+     "Herkunft",
+     "Use -dan or -den for movement away. After voiceless consonants use -tan or -ten.",
+     "Für die Herkunft steht -dan oder -den. Nach stimmlosen Konsonanten steht -tan oder -ten.",
+     "evden"
+    ],
+    [
+     "Directions",
+     "Wegbeschreibung",
+     "Use the verb stem for a direct instruction to a friend. Put direction first.",
+     "Der Verbstamm ist die Aufforderung an eine Person. Die Richtung steht davor.",
+     "sağa dön"
+    ]
+   ],
+   "stories": [
+    [
+     "Evden çıkıyorum. Parka gidiyorum. Ali parkta.",
+     "I’m leaving home. I’m going to the park. Ali is there.",
+     "Ich gehe von zu Hause los. Ich gehe zum Park. Ali ist dort."
+    ],
+    [
+     "Okul nerede? Düz git. Sağa dön. İşte okul!",
+     "Where’s the school? Go straight. Turn right. There it is!",
+     "Wo ist die Schule? Geradeaus. Rechts abbiegen. Da ist sie!"
+    ],
+    [
+     "Ali okuldan geliyor. Ben eve gidiyorum. Güle güle!",
+     "Ali is coming from school. I’m going home. Bye!",
+     "Ali kommt aus der Schule. Ich gehe nach Hause. Tschüss!"
+    ]
+   ],
+   "words": [
+    "evden",
+    "çıkıyorum",
+    "parka",
+    "parkta",
+    "okul",
+    "düz",
+    "git",
+    "sağa",
+    "dön",
+    "işte",
+    "okuldan",
+    "eve"
+   ]
+  },
+  {
+   "title": [
+    "Body and health",
+    "Körper und Gesundheit"
+   ],
+   "lessons": [
+    [
+     "My head",
+     "Mein Kopf",
+     "For body parts add the personal ending. Baş + ım becomes my head.",
+     "Körperteile erhalten eine Besitzendung. Baş + ım bedeutet mein Kopf.",
+     "başım"
+    ],
+    [
+     "Pain",
+     "Schmerzen",
+     "Name the affected part before ağrıyor. The body part is the subject.",
+     "Nenne vor ağrıyor den Körperteil. Er ist das Subjekt.",
+     "elim ağrıyor"
+    ],
+    [
+     "Description",
+     "Beschreibung",
+     "Place an adjective after the subject to describe it. No present tense is needed for is.",
+     "Das Adjektiv nach dem Subjekt beschreibt es. Ist bleibt im Präsens unausgesprochen.",
+     "saçım uzun"
+    ]
+   ],
+   "stories": [
+    [
+     "Başım ağrıyor. Su içiyorum. Şimdi iyiyim.",
+     "My head hurts. I drink water. I’m fine now.",
+     "Mein Kopf tut weh. Ich trinke Wasser. Jetzt geht es mir gut."
+    ],
+    [
+     "Elim ağrıyor. Hangi el? Sağ el.",
+     "My hand hurts. Which hand? The right hand.",
+     "Meine Hand tut weh. Welche Hand? Die rechte."
+    ],
+    [
+     "Saçım uzun. Annemin saçı kısa. İkimiz de mutluyuz.",
+     "My hair is long. Mum’s hair is short. We’re both happy.",
+     "Mein Haar ist lang. Mamas Haar ist kurz. Wir sind beide glücklich."
+    ]
+   ],
+   "words": [
+    "başım",
+    "ağrıyor",
+    "iyiyim",
+    "elim",
+    "hangi",
+    "el",
+    "sağ",
+    "saçım",
+    "uzun",
+    "annemin",
+    "saçı",
+    "kısa",
+    "ikimiz",
+    "mutluyuz"
+   ]
+  },
+  {
+   "title": [
+    "Yesterday",
+    "Gestern"
+   ],
+   "lessons": [
+    [
+     "Past",
+     "Vergangenheit",
+     "For a completed event use -dı, -di, -du or -dü. Add -m for I.",
+     "Für abgeschlossene Ereignisse steht -dı, -di, -du oder -dü. Für ich folgt -m.",
+     "geldim"
+    ],
+    [
+     "Consonants",
+     "Konsonanten",
+     "After ç f h k p s ş t the d becomes t. Git becomes gittim.",
+     "Nach ç f h k p s ş t wird d zu t. Aus git wird gittim.",
+     "gittim"
+    ],
+    [
+     "We",
+     "Wir",
+     "Add -k after the past suffix to describe what we did.",
+     "Nach der Vergangenheitsendung steht -k für wir.",
+     "içtik"
+    ]
+   ],
+   "stories": [
+    [
+     "Dün parka gittim. Ali geldi. Çay içtik.",
+     "I went to the park yesterday. Ali came. We had tea.",
+     "Gestern ging ich in den Park. Ali kam. Wir tranken Tee."
+    ],
+    [
+     "Eve geldim. Kedi yoktu. Kedi neredeydi? Masanın altında!",
+     "I came home. The cat was missing. Where was it? Under the table!",
+     "Ich kam heim. Die Katze fehlte. Wo war sie? Unter dem Tisch!"
+    ],
+    [
+     "Sabah erken kalktım. Kitap okudum. Sonra uyudum.",
+     "I got up early. I read a book. Then I slept.",
+     "Ich stand früh auf. Ich las ein Buch. Dann schlief ich."
+    ]
+   ],
+   "words": [
+    "dün",
+    "gittim",
+    "geldi",
+    "içtik",
+    "geldim",
+    "yoktu",
+    "neredeydi",
+    "kalktım",
+    "okudum",
+    "sonra",
+    "uyudum"
+   ]
+  },
+  {
+   "title": [
+    "Travel plans",
+    "Reisepläne"
+   ],
+   "lessons": [
+    [
+     "Future",
+     "Zukunft",
+     "Add -acak or -ecek to the verb stem. After a vowel insert y.",
+     "Hänge -acak oder -ecek an den Stamm. Nach Vokalen füge y ein.",
+     "gelecek"
+    ],
+    [
+     "I will",
+     "Ich werde",
+     "Before a vowel ending the k of -ecek softens to ğ.",
+     "Vor einer Vokalendung wird k in -ecek zu ğ.",
+     "gideceğim"
+    ],
+    [
+     "Together",
+     "Zusammen",
+     "Use -acağız or -eceğiz to make plans together.",
+     "Mit -acağız oder -eceğiz plant ihr gemeinsam.",
+     "gezeceğiz"
+    ]
+   ],
+   "stories": [
+    [
+     "Yarın Ankara’ya gideceğim. Ali de gelecek. Gezeceğiz!",
+     "Tomorrow I’ll go to Ankara. Ali will come too. We’ll explore!",
+     "Morgen fahre ich nach Ankara. Ali kommt auch. Wir gehen auf Erkundung!"
+    ],
+    [
+     "Sabah erken kalkacağım. Otobüse bineceğim. Sonra uyuyacağım.",
+     "I’ll get up early. I’ll board the bus. Then I’ll sleep.",
+     "Ich werde früh aufstehen. Ich steige in den Bus. Dann schlafe ich."
+    ],
+    [
+     "Ece gelecek mi? Evet! Birlikte çay içeceğiz.",
+     "Will Ece come? Yes! We’ll drink tea together.",
+     "Kommt Ece? Ja! Wir werden zusammen Tee trinken."
+    ]
+   ],
+   "words": [
+    "yarın",
+    "ankara’ya",
+    "gideceğim",
+    "gelecek",
+    "gezeceğiz",
+    "kalkacağım",
+    "otobüse",
+    "bineceğim",
+    "uyuyacağım",
+    "birlikte",
+    "içeceğiz"
+   ]
+  },
+  {
+   "title": [
+    "Habits",
+    "Gewohnheiten"
+   ],
+   "lessons": [
+    [
+     "Routine",
+     "Routine",
+     "Use the aorist for habits. Learn the stem and its usual ending together, as in iç + er.",
+     "Für Gewohnheiten steht der Aorist. Lerne Stamm und Endung zusammen, etwa iç + er.",
+     "içerim"
+    ],
+    [
+     "Negative habits",
+     "Verneinte Gewohnheiten",
+     "For I do not use -mam or -mem. Other persons such as o take -maz or -mez.",
+     "Für ich steht -mam oder -mem. Bei o steht -maz oder -mez.",
+     "içmem"
+    ],
+    [
+     "Questions",
+     "Fragen",
+     "Write the question particle separately. In the aorist attach the personal ending to it.",
+     "Schreibe das Fragewort getrennt. Im Aorist trägt es die Personalendung.",
+     "sever misin"
+    ]
+   ],
+   "stories": [
+    [
+     "Her sabah çay içerim. Kahve içmem. Ya sen?",
+     "I drink tea every morning. I don’t drink coffee. And you?",
+     "Jeden Morgen trinke ich Tee. Kaffee trinke ich nicht. Und du?"
+    ],
+    [
+     "Kahve sever misin? Evet, severim. Ama şimdi çay istiyorum.",
+     "Do you like coffee? Yes, I do. But now I want tea.",
+     "Magst du Kaffee? Ja. Aber jetzt möchte ich Tee."
+    ],
+    [
+     "Ali erken kalkar. Ben geç kalkarım. Birlikte kahvaltı yaparız.",
+     "Ali gets up early. I get up late. We have breakfast together.",
+     "Ali steht früh auf. Ich stehe spät auf. Wir frühstücken zusammen."
+    ]
+   ],
+   "words": [
+    "her",
+    "içerim",
+    "kahve",
+    "içmem",
+    "ya",
+    "sever",
+    "misin",
+    "severim",
+    "kalkar",
+    "geç",
+    "kalkarım",
+    "kahvaltı",
+    "yaparız"
+   ]
+  }
+ ],
+ "words": {
+  "günaydın": [
+   "Günaydın",
+   "good morning",
+   "guten Morgen",
+   ""
+  ],
+  "ben": [
+   "Ben",
+   "I",
+   "ich",
+   ""
+  ],
+  "ece": [
+   "Ece",
+   "Ece",
+   "Ece",
+   ""
+  ],
+  "sen": [
+   "Sen",
+   "you",
+   "du",
+   ""
+  ],
+  "kimsin": [
+   "kimsin",
+   "who are you",
+   "wer bist du",
+   "kim+sin"
+  ],
+  "merhaba": [
+   "Merhaba",
+   "hello",
+   "hallo",
+   ""
+  ],
+  "çay": [
+   "Çay",
+   "tea",
+   "Tee",
+   ""
+  ],
+  "mı": [
+   "mı",
+   "question",
+   "Frage",
+   ""
+  ],
+  "evet": [
+   "Evet",
+   "yes",
+   "ja",
+   ""
+  ],
+  "teşekkürler": [
+   "teşekkürler",
+   "thanks",
+   "danke",
+   ""
+  ],
+  "iyi": [
+   "İyi",
+   "good",
+   "gut",
+   ""
+  ],
+  "akşamlar": [
+   "akşamlar",
+   "evenings",
+   "Abende",
+   "akşam+lar"
+  ],
+  "hoşça": [
+   "Hoşça",
+   "pleasantly",
+   "wohl",
+   ""
+  ],
+  "kal": [
+   "kal",
+   "stay",
+   "bleib",
+   ""
+  ],
+  "güle": [
+   "Güle",
+   "smiling",
+   "lächelnd",
+   ""
+  ],
+  "ali": [
+   "Ali",
+   "Ali",
+   "Ali",
+   ""
+  ],
+  "öğrenciyim": [
+   "Öğrenciyim",
+   "I am a student",
+   "ich studiere",
+   "öğrenci+y+im"
+  ],
+  "de": [
+   "de",
+   "too",
+   "auch",
+   ""
+  ],
+  "öğrencisin": [
+   "öğrencisin",
+   "you are a student",
+   "du studierst",
+   "öğrenci+sin"
+  ],
+  "o": [
+   "O",
+   "he or she",
+   "er oder sie",
+   ""
+  ],
+  "kim": [
+   "kim",
+   "who",
+   "wer",
+   ""
+  ],
+  "öğretmen": [
+   "Öğretmen",
+   "teacher",
+   "Lehrkraft",
+   ""
+  ],
+  "doktorum": [
+   "doktorum",
+   "I am a doctor",
+   "ich bin Arzt",
+   "doktor+um"
+  ],
+  "öğretmensin": [
+   "öğretmensin",
+   "you teach",
+   "du bist Lehrkraft",
+   "öğretmen+sin"
+  ],
+  "biz": [
+   "Biz",
+   "we",
+   "wir",
+   ""
+  ],
+  "arkadaşız": [
+   "arkadaşız",
+   "we are friends",
+   "wir sind Freunde",
+   "arkadaş+ız"
+  ],
+  "bu": [
+   "Bu",
+   "this",
+   "dies",
+   ""
+  ],
+  "ne": [
+   "ne",
+   "what",
+   "was",
+   ""
+  ],
+  "kitap": [
+   "kitap",
+   "book",
+   "Buch",
+   ""
+  ],
+  "şu": [
+   "Şu",
+   "that there",
+   "das dort",
+   ""
+  ],
+  "defter": [
+   "defter",
+   "notebook",
+   "Heft",
+   ""
+  ],
+  "iki": [
+   "İki",
+   "two",
+   "zwei",
+   ""
+  ],
+  "kalem": [
+   "kalem",
+   "pen",
+   "Stift",
+   ""
+  ],
+  "kalemler": [
+   "Kalemler",
+   "pens",
+   "Stifte",
+   "kalem+ler"
+  ],
+  "mavi": [
+   "mavi",
+   "blue",
+   "blau",
+   ""
+  ],
+  "beyaz": [
+   "beyaz",
+   "white",
+   "weiß",
+   ""
+  ],
+  "kitaplar": [
+   "kitaplar",
+   "books",
+   "Bücher",
+   "kitap+lar"
+  ],
+  "yeni": [
+   "yeni",
+   "new",
+   "neu",
+   ""
+  ],
+  "eski": [
+   "eski",
+   "old",
+   "alt",
+   ""
+  ],
+  "ama": [
+   "Ama",
+   "but",
+   "aber",
+   ""
+  ],
+  "güzel": [
+   "güzel",
+   "beautiful",
+   "schön",
+   ""
+  ],
+  "evde": [
+   "Evde",
+   "at home",
+   "zu Hause",
+   "ev+de"
+  ],
+  "bir": [
+   "bir",
+   "a",
+   "ein",
+   ""
+  ],
+  "kedi": [
+   "kedi",
+   "cat",
+   "Katze",
+   ""
+  ],
+  "var": [
+   "var",
+   "there is",
+   "es gibt",
+   ""
+  ],
+  "nerede": [
+   "nerede",
+   "where",
+   "wo",
+   "nere+de"
+  ],
+  "masanın": [
+   "Masanın",
+   "of the table",
+   "des Tisches",
+   "masa+nın"
+  ],
+  "altında": [
+   "altında",
+   "under it",
+   "darunter",
+   "alt+ı+n+da"
+  ],
+  "üstünde": [
+   "üstünde",
+   "on it",
+   "darauf",
+   "üst+ü+n+de"
+  ],
+  "yanında": [
+   "yanında",
+   "beside it",
+   "daneben",
+   "yan+ı+n+da"
+  ],
+  "yok": [
+   "yok",
+   "there is no",
+   "es gibt kein",
+   ""
+  ],
+  "su": [
+   "Su",
+   "water",
+   "Wasser",
+   ""
+  ],
+  "arkasında": [
+   "arkasında",
+   "behind it",
+   "dahinter",
+   "arka+sı+n+da"
+  ],
+  "önünde": [
+   "önünde",
+   "in front of it",
+   "davor",
+   "ön+ü+n+de"
+  ],
+  "annem": [
+   "annem",
+   "my mother",
+   "meine Mutter",
+   "anne+m"
+  ],
+  "doktor": [
+   "doktor",
+   "doctor",
+   "Arzt",
+   ""
+  ],
+  "babam": [
+   "babam",
+   "my father",
+   "mein Vater",
+   "baba+m"
+  ],
+  "baban": [
+   "Baban",
+   "your father",
+   "dein Vater",
+   "baba+n"
+  ],
+  "annen": [
+   "Annen",
+   "your mother",
+   "deine Mutter",
+   "anne+n"
+  ],
+  "mi": [
+   "mi",
+   "question",
+   "Frage",
+   ""
+  ],
+  "ali’nin": [
+   "Ali’nin",
+   "Ali’s",
+   "Alis",
+   "Ali+nin"
+  ],
+  "annesi": [
+   "annesi",
+   "his mother",
+   "seine Mutter",
+   "anne+si"
+  ],
+  "okulda": [
+   "Okulda",
+   "at school",
+   "in der Schule",
+   "okul+da"
+  ],
+  "sabah": [
+   "Sabah",
+   "morning",
+   "Morgen",
+   ""
+  ],
+  "erken": [
+   "erken",
+   "early",
+   "früh",
+   ""
+  ],
+  "kalkıyorum": [
+   "kalkıyorum",
+   "I get up",
+   "ich stehe auf",
+   "kalk+ıyor+um"
+  ],
+  "içiyorum": [
+   "içiyorum",
+   "I drink",
+   "ich trinke",
+   "iç+iyor+um"
+  ],
+  "okula": [
+   "Okula",
+   "to school",
+   "zur Schule",
+   "okul+a"
+  ],
+  "gidiyorum": [
+   "gidiyorum",
+   "I go",
+   "ich gehe",
+   "git>gid+iyor+um"
+  ],
+  "geliyor": [
+   "geliyor",
+   "is coming",
+   "kommt",
+   "gel+iyor"
+  ],
+  "gelmiyor": [
+   "gelmiyor",
+   "is not coming",
+   "kommt nicht",
+   "gel+m+iyor"
+  ],
+  "şimdi": [
+   "Şimdi",
+   "now",
+   "jetzt",
+   ""
+  ],
+  "evdeyim": [
+   "evdeyim",
+   "I am home",
+   "ich bin zu Hause",
+   "ev+de+y+im"
+  ],
+  "okuyorum": [
+   "okuyorum",
+   "I read",
+   "ich lese",
+   "oku+yor+um"
+  ],
+  "uyuyor": [
+   "uyuyor",
+   "is sleeping",
+   "schläft",
+   "uyu+yor"
+  ],
+  "kilo": [
+   "kilo",
+   "kilo",
+   "Kilo",
+   ""
+  ],
+  "elma": [
+   "elma",
+   "apple",
+   "Apfel",
+   ""
+  ],
+  "istiyorum": [
+   "istiyorum",
+   "I want",
+   "ich möchte",
+   "iste>ist+iyor+um"
+  ],
+  "başka": [
+   "Başka",
+   "anything else",
+   "sonst noch etwas",
+   ""
+  ],
+  "lütfen": [
+   "lütfen",
+   "please",
+   "bitte",
+   ""
+  ],
+  "kırmızı": [
+   "kırmızı",
+   "red",
+   "rot",
+   ""
+  ],
+  "elmayı": [
+   "Elmayı",
+   "the apple",
+   "den Apfel",
+   "elma+y+ı"
+  ],
+  "alıyorum": [
+   "alıyorum",
+   "I take",
+   "ich nehme",
+   "al+ıyor+um"
+  ],
+  "kadar": [
+   "kadar",
+   "as much",
+   "so viel",
+   ""
+  ],
+  "on": [
+   "On",
+   "ten",
+   "zehn",
+   ""
+  ],
+  "lira": [
+   "lira",
+   "lira",
+   "Lira",
+   ""
+  ],
+  "evden": [
+   "Evden",
+   "from home",
+   "von zu Hause",
+   "ev+den"
+  ],
+  "çıkıyorum": [
+   "çıkıyorum",
+   "I leave",
+   "ich gehe hinaus",
+   "çık+ıyor+um"
+  ],
+  "parka": [
+   "Parka",
+   "to the park",
+   "zum Park",
+   "park+a"
+  ],
+  "parkta": [
+   "parkta",
+   "in the park",
+   "im Park",
+   "park+ta"
+  ],
+  "okul": [
+   "Okul",
+   "school",
+   "Schule",
+   ""
+  ],
+  "düz": [
+   "Düz",
+   "straight",
+   "geradeaus",
+   ""
+  ],
+  "git": [
+   "git",
+   "go",
+   "geh",
+   ""
+  ],
+  "sağa": [
+   "Sağa",
+   "to the right",
+   "nach rechts",
+   "sağ+a"
+  ],
+  "dön": [
+   "dön",
+   "turn",
+   "dreh dich",
+   ""
+  ],
+  "işte": [
+   "İşte",
+   "here is",
+   "hier ist",
+   ""
+  ],
+  "okuldan": [
+   "okuldan",
+   "from school",
+   "von der Schule",
+   "okul+dan"
+  ],
+  "eve": [
+   "eve",
+   "homeward",
+   "nach Hause",
+   "ev+e"
+  ],
+  "başım": [
+   "Başım",
+   "my head",
+   "mein Kopf",
+   "baş+ım"
+  ],
+  "ağrıyor": [
+   "ağrıyor",
+   "hurts",
+   "tut weh",
+   "ağrı+yor"
+  ],
+  "iyiyim": [
+   "iyiyim",
+   "I am well",
+   "mir geht es gut",
+   "iyi+y+im"
+  ],
+  "elim": [
+   "Elim",
+   "my hand",
+   "meine Hand",
+   "el+im"
+  ],
+  "hangi": [
+   "Hangi",
+   "which",
+   "welche",
+   ""
+  ],
+  "el": [
+   "el",
+   "hand",
+   "Hand",
+   ""
+  ],
+  "sağ": [
+   "Sağ",
+   "right",
+   "rechts",
+   ""
+  ],
+  "saçım": [
+   "Saçım",
+   "my hair",
+   "mein Haar",
+   "saç+ım"
+  ],
+  "uzun": [
+   "uzun",
+   "long",
+   "lang",
+   ""
+  ],
+  "annemin": [
+   "Annemin",
+   "my mother’s",
+   "meiner Mutter",
+   "anne+m+in"
+  ],
+  "saçı": [
+   "saçı",
+   "her hair",
+   "ihr Haar",
+   "saç+ı"
+  ],
+  "kısa": [
+   "kısa",
+   "short",
+   "kurz",
+   ""
+  ],
+  "ikimiz": [
+   "İkimiz",
+   "both of us",
+   "wir beide",
+   "iki+miz"
+  ],
+  "mutluyuz": [
+   "mutluyuz",
+   "we are happy",
+   "wir sind glücklich",
+   "mutlu+y+uz"
+  ],
+  "dün": [
+   "Dün",
+   "yesterday",
+   "gestern",
+   ""
+  ],
+  "gittim": [
+   "gittim",
+   "I went",
+   "ich ging",
+   "git+ti+m"
+  ],
+  "geldi": [
+   "geldi",
+   "came",
+   "kam",
+   "gel+di"
+  ],
+  "içtik": [
+   "içtik",
+   "we drank",
+   "wir tranken",
+   "iç+ti+k"
+  ],
+  "geldim": [
+   "geldim",
+   "I came",
+   "ich kam",
+   "gel+di+m"
+  ],
+  "yoktu": [
+   "yoktu",
+   "was absent",
+   "fehlte",
+   "yok+tu"
+  ],
+  "neredeydi": [
+   "neredeydi",
+   "where was it",
+   "wo war es",
+   "nere+de+y+di"
+  ],
+  "kalktım": [
+   "kalktım",
+   "I got up",
+   "ich stand auf",
+   "kalk+tı+m"
+  ],
+  "okudum": [
+   "okudum",
+   "I read (past)",
+   "ich las",
+   "oku+du+m"
+  ],
+  "sonra": [
+   "Sonra",
+   "then",
+   "dann",
+   ""
+  ],
+  "uyudum": [
+   "uyudum",
+   "I slept",
+   "ich schlief",
+   "uyu+du+m"
+  ],
+  "yarın": [
+   "Yarın",
+   "tomorrow",
+   "morgen",
+   ""
+  ],
+  "ankara’ya": [
+   "Ankara’ya",
+   "to Ankara",
+   "nach Ankara",
+   "Ankara+y+a"
+  ],
+  "gideceğim": [
+   "gideceğim",
+   "I will go",
+   "ich werde fahren",
+   "git>gid+eceğ+im"
+  ],
+  "gelecek": [
+   "gelecek",
+   "will come",
+   "wird kommen",
+   "gel+ecek"
+  ],
+  "gezeceğiz": [
+   "Gezeceğiz",
+   "we will explore",
+   "wir werden erkunden",
+   "gez+eceğ+iz"
+  ],
+  "kalkacağım": [
+   "kalkacağım",
+   "I will get up",
+   "ich werde aufstehen",
+   "kalk+acağ+ım"
+  ],
+  "otobüse": [
+   "Otobüse",
+   "onto the bus",
+   "in den Bus",
+   "otobüs+e"
+  ],
+  "bineceğim": [
+   "bineceğim",
+   "I will board",
+   "ich werde einsteigen",
+   "bin+eceğ+im"
+  ],
+  "uyuyacağım": [
+   "uyuyacağım",
+   "I will sleep",
+   "ich werde schlafen",
+   "uyu+y+acağ+ım"
+  ],
+  "birlikte": [
+   "Birlikte",
+   "together",
+   "zusammen",
+   ""
+  ],
+  "içeceğiz": [
+   "içeceğiz",
+   "we will drink",
+   "wir werden trinken",
+   "iç+eceğ+iz"
+  ],
+  "her": [
+   "Her",
+   "every",
+   "jeden",
+   ""
+  ],
+  "içerim": [
+   "içerim",
+   "I drink regularly",
+   "ich trinke regelmäßig",
+   "iç+er+im"
+  ],
+  "kahve": [
+   "Kahve",
+   "coffee",
+   "Kaffee",
+   ""
+  ],
+  "içmem": [
+   "içmem",
+   "I don’t drink",
+   "ich trinke nicht",
+   "iç+me+m"
+  ],
+  "ya": [
+   "Ya",
+   "and what about",
+   "und",
+   ""
+  ],
+  "sever": [
+   "sever",
+   "likes",
+   "mag",
+   "sev+er"
+  ],
+  "misin": [
+   "misin",
+   "question for you",
+   "Frage an dich",
+   "mi+sin"
+  ],
+  "severim": [
+   "severim",
+   "I like",
+   "ich mag",
+   "sev+er+im"
+  ],
+  "kalkar": [
+   "kalkar",
+   "gets up",
+   "steht auf",
+   "kalk+ar"
+  ],
+  "geç": [
+   "geç",
+   "late",
+   "spät",
+   ""
+  ],
+  "kalkarım": [
+   "kalkarım",
+   "I get up",
+   "ich stehe auf",
+   "kalk+ar+ım"
+  ],
+  "kahvaltı": [
+   "kahvaltı",
+   "breakfast",
+   "Frühstück",
+   ""
+  ],
+  "yaparız": [
+   "yaparız",
+   "we do",
+   "wir machen",
+   "yap+ar+ız"
+  ],
+  "baş": [
+   "baş",
+   "head",
+   "Kopf",
+   ""
+  ],
+  "saç": [
+   "saç",
+   "hair",
+   "Haar",
+   ""
+  ],
+  "parmak": [
+   "parmak",
+   "finger",
+   "Finger",
+   ""
+  ],
+  "göz": [
+   "göz",
+   "eye",
+   "Auge",
+   ""
+  ],
+  "diz": [
+   "diz",
+   "knee",
+   "Knie",
+   ""
+  ],
+  "ayak": [
+   "ayak",
+   "foot",
+   "Fuß",
+   ""
+  ],
+  "kol": [
+   "kol",
+   "arm",
+   "Arm",
+   ""
+  ],
+  "masanın üstünde": [
+   "masanın üstünde",
+   "on the table",
+   "auf dem Tisch",
+   ""
+  ],
+  "masanın altında": [
+   "masanın altında",
+   "under the table",
+   "unter dem Tisch",
+   ""
+  ],
+  "masanın yanında": [
+   "masanın yanında",
+   "beside the table",
+   "neben dem Tisch",
+   ""
+  ],
+  "masanın arkasında": [
+   "masanın arkasında",
+   "behind the table",
+   "hinter dem Tisch",
+   ""
+  ],
+  "masanın önünde": [
+   "masanın önünde",
+   "in front of the table",
+   "vor dem Tisch",
+   ""
+  ],
+  "tencere": [
+   "tencere",
+   "pot",
+   "Topf",
+   ""
+  ],
+  "kaşık": [
+   "kaşık",
+   "spoon",
+   "Löffel",
+   ""
+  ],
+  "bıçak": [
+   "bıçak",
+   "knife",
+   "Messer",
+   ""
+  ],
+  "çatal": [
+   "çatal",
+   "fork",
+   "Gabel",
+   ""
+  ],
+  "tabak": [
+   "tabak",
+   "plate",
+   "Teller",
+   ""
+  ],
+  "bardak": [
+   "bardak",
+   "glass",
+   "Glas",
+   ""
+  ],
+  "yatak": [
+   "yatak",
+   "bed",
+   "Bett",
+   ""
+  ],
+  "lamba": [
+   "lamba",
+   "lamp",
+   "Lampe",
+   ""
+  ],
+  "saat": [
+   "saat",
+   "clock",
+   "Uhr",
+   ""
+  ],
+  "pencere": [
+   "pencere",
+   "window",
+   "Fenster",
+   ""
+  ],
+  "kapı": [
+   "kapı",
+   "door",
+   "Tür",
+   ""
+  ],
+  "sandalye": [
+   "sandalye",
+   "chair",
+   "Stuhl",
+   ""
+  ],
+  "gömlek": [
+   "gömlek",
+   "shirt",
+   "Hemd",
+   ""
+  ],
+  "pantolon": [
+   "pantolon",
+   "trousers",
+   "Hose",
+   ""
+  ],
+  "elbise": [
+   "elbise",
+   "dress",
+   "Kleid",
+   ""
+  ],
+  "ayakkabı": [
+   "ayakkabı",
+   "shoe",
+   "Schuh",
+   ""
+  ],
+  "şapka": [
+   "şapka",
+   "hat",
+   "Hut",
+   ""
+  ],
+  "çorap": [
+   "çorap",
+   "sock",
+   "Socke",
+   ""
+  ],
+  "ekmek": [
+   "ekmek",
+   "bread",
+   "Brot",
+   ""
+  ],
+  "peynir": [
+   "peynir",
+   "cheese",
+   "Käse",
+   ""
+  ],
+  "yumurta": [
+   "yumurta",
+   "egg",
+   "Ei",
+   ""
+  ],
+  "domates": [
+   "domates",
+   "tomato",
+   "Tomate",
+   ""
+  ],
+  "muz": [
+   "muz",
+   "banana",
+   "Banane",
+   ""
+  ],
+  "hastane": [
+   "hastane",
+   "hospital",
+   "Krankenhaus",
+   ""
+  ],
+  "otobüs": [
+   "otobüs",
+   "bus",
+   "Bus",
+   ""
+  ],
+  "banka": [
+   "banka",
+   "bank",
+   "Bank",
+   ""
+  ],
+  "ev": [
+   "ev",
+   "house",
+   "Haus",
+   ""
+  ],
+  "araba": [
+   "araba",
+   "car",
+   "Auto",
+   ""
+  ],
+  "köpek": [
+   "köpek",
+   "dog",
+   "Hund",
+   ""
+  ],
+  "kuş": [
+   "kuş",
+   "bird",
+   "Vogel",
+   ""
+  ],
+  "balık": [
+   "balık",
+   "fish",
+   "Fisch",
+   ""
+  ],
+  "at": [
+   "at",
+   "horse",
+   "Pferd",
+   ""
+  ],
+  "tavşan": [
+   "tavşan",
+   "rabbit",
+   "Kaninchen",
+   ""
+  ]
+ },
+ "scenes": [
+  {
+   "title": [
+    "Body",
+    "Körper"
+   ],
+   "words": [
+    "baş",
+    "saç",
+    "el",
+    "parmak",
+    "göz",
+    "diz",
+    "ayak",
+    "kol"
+   ]
+  },
+  {
+   "title": [
+    "Position",
+    "Position"
+   ],
+   "words": [
+    "masanın üstünde",
+    "masanın altında",
+    "masanın yanında",
+    "masanın arkasında",
+    "masanın önünde"
+   ]
+  },
+  {
+   "title": [
+    "Kitchen",
+    "Küche"
+   ],
+   "words": [
+    "tencere",
+    "kaşık",
+    "bıçak",
+    "çatal",
+    "tabak",
+    "bardak"
+   ]
+  },
+  {
+   "title": [
+    "Bedroom",
+    "Schlafzimmer"
+   ],
+   "words": [
+    "yatak",
+    "lamba",
+    "saat",
+    "pencere",
+    "kapı",
+    "sandalye"
+   ]
+  },
+  {
+   "title": [
+    "Clothes",
+    "Kleidung"
+   ],
+   "words": [
+    "gömlek",
+    "pantolon",
+    "elbise",
+    "ayakkabı",
+    "şapka",
+    "çorap"
+   ]
+  },
+  {
+   "title": [
+    "Food",
+    "Essen"
+   ],
+   "words": [
+    "elma",
+    "ekmek",
+    "peynir",
+    "yumurta",
+    "domates",
+    "muz"
+   ]
+  },
+  {
+   "title": [
+    "City",
+    "Stadt"
+   ],
+   "words": [
+    "okul",
+    "hastane",
+    "otobüs",
+    "banka",
+    "ev",
+    "araba"
+   ]
+  },
+  {
+   "title": [
+    "Animals",
+    "Tiere"
+   ],
+   "words": [
+    "kedi",
+    "köpek",
+    "kuş",
+    "balık",
+    "at",
+    "tavşan"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+Body|Körper|baş/head/Kopf;saç/hair/Haar;el/hand/Hand;parmak/finger/Finger;göz/eye/Auge;diz/knee/Knie;ayak/foot/Fuß;kol/arm/Arm
+Position|Position|masanın üstünde/on the table/auf dem Tisch;masanın altında/under the table/unter dem Tisch;masanın yanında/beside the table/neben dem Tisch;masanın arkasında/behind the table/hinter dem Tisch;masanın önünde/in front of the table/vor dem Tisch
+Kitchen|Küche|tencere/pot/Topf;kaşık/spoon/Löffel;bıçak/knife/Messer;çatal/fork/Gabel;tabak/plate/Teller;bardak/glass/Glas
+Bedroom|Schlafzimmer|yatak/bed/Bett;lamba/lamp/Lampe;saat/clock/Uhr;pencere/window/Fenster;kapı/door/Tür;sandalye/chair/Stuhl
+Clothes|Kleidung|gömlek/shirt/Hemd;pantolon/trousers/Hose;elbise/dress/Kleid;ayakkabı/shoe/Schuh;şapka/hat/Hut;çorap/sock/Socke
+Food|Essen|elma/apple/Apfel;ekmek/bread/Brot;peynir/cheese/Käse;yumurta/egg/Ei;domates/tomato/Tomate;muz/banana/Banane
+City|Stadt|okul/school/Schule;hastane/hospital/Krankenhaus;otobüs/bus/Bus;banka/bank/Bank;ev/house/Haus;araba/car/Auto
+Animals|Tiere|kedi/cat/Katze;köpek/dog/Hund;kuş/bird/Vogel;balık/fish/Fisch;at/horse/Pferd;tavşan/rabbit/Kaninchen
