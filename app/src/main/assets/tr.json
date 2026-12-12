@@ -10,7 +10,7 @@
     [
      "Sounds",
      "Laute",
-     "ç sounds like ch in teaCH. ş sounds like sh. Read çay slowly.",
+     "ç sounds like ch in teach. ş sounds like sh. Read çay slowly.",
      "ç klingt wie tsch, ş wie sch. Lies çay langsam.",
      "çay"
     ],
@@ -742,8 +742,8 @@
    "stories": [
     [
      "Evden çıkıyorum. Parka gidiyorum. Ali parkta.",
-     "I’m leaving home. I’m going to the park. Ali is there.",
-     "Ich gehe von zu Hause los. Ich gehe zum Park. Ali ist dort."
+     "I’m leaving home. I’m going to the park. Ali is in the park.",
+     "Ich gehe von zu Hause los. Ich gehe zum Park. Ali ist im Park."
     ],
     [
      "Okul nerede? Düz git. Sağa dön. İşte okul!",
@@ -1052,7 +1052,7 @@
     [
      "Yarın Ankara’ya gideceğim. Ali de gelecek. Gezeceğiz!",
      "Tomorrow I’ll go to Ankara. Ali will come too. We’ll explore!",
-     "Morgen fahre ich nach Ankara. Ali kommt auch. Wir gehen auf Erkundung!"
+     "Morgen fahre ich nach Ankara. Ali kommt auch. Wir erkunden die Gegend!"
     ],
     [
      "Sabah erken kalkacağım. Otobüse bineceğim. Sonra uyuyacağım.",
@@ -1270,8 +1270,8 @@
   ],
   "mı": [
    "mı",
-   "question",
-   "Frage",
+   "question particle",
+   "Fragepartikel",
    ""
   ],
   "evet": [
@@ -1325,7 +1325,7 @@
   "öğrenciyim": [
    "Öğrenciyim",
    "I am a student",
-   "ich studiere",
+   "ich bin Student oder Studentin",
    "öğrenci+y+im"
   ],
   "de": [
@@ -1337,13 +1337,13 @@
   "öğrencisin": [
    "öğrencisin",
    "you are a student",
-   "du studierst",
+   "du bist Student oder Studentin",
    "öğrenci+sin"
   ],
   "o": [
    "O",
-   "he or she",
-   "er oder sie",
+   "he, she or it",
+   "er, sie oder es",
    ""
   ],
   "kim": [
@@ -1366,7 +1366,7 @@
   ],
   "öğretmensin": [
    "öğretmensin",
-   "you teach",
+   "you are a teacher",
    "du bist Lehrkraft",
    "öğretmen+sin"
   ],
@@ -1480,8 +1480,8 @@
   ],
   "bir": [
    "bir",
-   "a",
-   "ein",
+   "one or a",
+   "eins oder ein",
    ""
   ],
   "kedi": [
@@ -1582,8 +1582,8 @@
   ],
   "mi": [
    "mi",
-   "question",
-   "Frage",
+   "question particle",
+   "Fragepartikel",
    ""
   ],
   "ali’nin": [
@@ -1594,8 +1594,8 @@
   ],
   "annesi": [
    "annesi",
-   "his mother",
-   "seine Mutter",
+   "his or her mother",
+   "seine oder ihre Mutter",
    "anne+si"
   ],
   "okulda": [
@@ -1726,8 +1726,8 @@
   ],
   "kadar": [
    "kadar",
-   "as much",
-   "so viel",
+   "as much as",
+   "so viel wie",
    ""
   ],
   "on": [
@@ -1792,14 +1792,14 @@
   ],
   "dön": [
    "dön",
-   "turn",
-   "dreh dich",
+   "turn or return",
+   "bieg ab oder kehr zurück",
    ""
   ],
   "işte": [
    "İşte",
-   "here is",
-   "hier ist",
+   "here is or there is",
+   "hier ist oder da ist",
    ""
   ],
   "okuldan": [
@@ -1876,8 +1876,8 @@
   ],
   "saçı": [
    "saçı",
-   "her hair",
-   "ihr Haar",
+   "his or her hair",
+   "sein oder ihr Haar",
    "saç+ı"
   ],
   "kısa": [
@@ -1954,8 +1954,8 @@
   ],
   "sonra": [
    "Sonra",
-   "then",
-   "dann",
+   "then or afterwards",
+   "dann oder danach",
    ""
   ],
   "uyudum": [
@@ -2056,8 +2056,8 @@
   ],
   "ya": [
    "Ya",
-   "and what about",
-   "und",
+   "what about",
+   "und was ist mit",
    ""
   ],
   "sever": [
@@ -2381,13 +2381,13 @@
   "hoşça kal": [
    "Hoşça kal",
    "goodbye (to someone staying)",
-   "mach’s gut (zum Bleibenden)",
+   "mach’s gut (zur Person, die bleibt)",
    ""
   ],
   "güle güle": [
    "Güle güle",
    "goodbye (to someone leaving)",
-   "tschüss (zum Gehenden)",
+   "tschüss (zur Person, die geht)",
    ""
   ],
   "iyi akşamlar": [
@@ -2680,14 +2680,14 @@
   ],
   "türk": [
    "Türk",
-   "Turk",
-   "Türke",
+   "Turkish person",
+   "Türke oder Türkin",
    ""
   ],
   "alman": [
    "Alman",
    "German person",
-   "Deutscher",
+   "Deutscher oder Deutsche",
    ""
   ],
   "insan": [
@@ -3802,7 +3802,7 @@
   ],
   "biber": [
    "biber",
-   "pepper",
+   "pepper (vegetable)",
    "Paprika",
    ""
   ],
@@ -3881,7 +3881,7 @@
   "tavuk": [
    "tavuk",
    "chicken",
-   "Hähnchen",
+   "Huhn",
    ""
   ],
   "çorba": [
@@ -5038,8 +5038,8 @@
   ],
   "ay": [
    "ay",
-   "month",
-   "Monat",
+   "month or moon",
+   "Monat oder Mond",
    ""
   ],
   "yıl": [
@@ -7236,6 +7236,201 @@
    "claim": [
     "Ali gets up late.",
     "Ali steht spät auf."
+   ]
+  }
+ ],
+ "context": [
+  {},
+  {
+   "çay": [
+    "tea (offered as a drink)",
+    "Tee (als Angebot)"
+   ]
+  },
+  {
+   "iyi": [
+    "good (in a greeting)",
+    "gut (im Gruß)"
+   ]
+  },
+  {
+   "de": [
+    "too",
+    "auch"
+   ]
+  },
+  {
+   "o": [
+    "she",
+    "sie"
+   ],
+   "öğretmen": [
+    "teacher",
+    "Lehrerin"
+   ]
+  },
+  {
+   "öğretmensin": [
+    "you are a teacher",
+    "du bist Lehrerin"
+   ]
+  },
+  {},
+  {},
+  {},
+  {
+   "bir": [
+    "a",
+    "eine"
+   ]
+  },
+  {},
+  {},
+  {
+   "doktor": [
+    "doctor",
+    "Ärztin"
+   ],
+   "öğretmen": [
+    "teacher",
+    "Lehrer"
+   ]
+  },
+  {
+   "de": [
+    "too",
+    "auch"
+   ]
+  },
+  {
+   "annesi": [
+    "his mother",
+    "seine Mutter"
+   ]
+  },
+  {},
+  {
+   "geliyor": [
+    "he is coming",
+    "er kommt"
+   ],
+   "gelmiyor": [
+    "she isn’t coming",
+    "sie kommt nicht"
+   ]
+  },
+  {
+   "okuyorum": [
+    "I’m reading",
+    "ich lese gerade"
+   ]
+  },
+  {
+   "bir": [
+    "one",
+    "ein"
+   ],
+   "istiyorum": [
+    "I’d like",
+    "ich möchte"
+   ]
+  },
+  {
+   "alıyorum": [
+    "I’ll take it",
+    "ich nehme ihn"
+   ]
+  },
+  {
+   "ne kadar": [
+    "how much",
+    "wie viel"
+   ]
+  },
+  {},
+  {
+   "dön": [
+    "turn",
+    "bieg ab"
+   ],
+   "işte": [
+    "there it is",
+    "da ist sie"
+   ]
+  },
+  {
+   "geliyor": [
+    "he is coming",
+    "er kommt"
+   ]
+  },
+  {},
+  {
+   "hangi": [
+    "which",
+    "welche"
+   ]
+  },
+  {
+   "saçı": [
+    "her hair",
+    "ihr Haar"
+   ],
+   "de": [
+    "both (with ikimiz)",
+    "beide (mit ikimiz)"
+   ]
+  },
+  {
+   "geldi": [
+    "he came",
+    "er kam"
+   ]
+  },
+  {
+   "yoktu": [
+    "was missing",
+    "fehlte"
+   ]
+  },
+  {},
+  {
+   "de": [
+    "too",
+    "auch"
+   ],
+   "gelecek": [
+    "he’ll come",
+    "er wird kommen"
+   ]
+  },
+  {},
+  {
+   "gelecek": [
+    "will she come (with mi)",
+    "kommt sie (mit mi)"
+   ]
+  },
+  {
+   "ya sen": [
+    "what about you",
+    "und du"
+   ]
+  },
+  {
+   "sever misin": [
+    "do you like",
+    "magst du"
+   ]
+  },
+  {
+   "kalkar": [
+    "he gets up",
+    "er steht auf"
+   ],
+   "kahvaltı yaparız": [
+    "we have breakfast",
+    "wir frühstücken"
    ]
   }
  ]

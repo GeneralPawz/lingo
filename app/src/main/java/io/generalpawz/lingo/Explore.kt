@@ -39,7 +39,9 @@ private fun Body(words: List<Word>, selected: Int, choose: (Int) -> Unit) {
         val centers = bodyPins.map { pin ->
             if (pin.right) maxWidth - inset else inset
         }
-        val heights = bodyPins.map { (maxHeight * it.labelY).coerceIn(inset, maxHeight - inset) }
+        val heights = bodyPins.mapIndexed { i, pin ->
+            (maxHeight * pin.labelY).coerceIn(if (i == 0) inset + 48.dp else inset, maxHeight - inset)
+        }
         Canvas(Modifier.fillMaxSize()) {
             bodyPins.forEachIndexed { i, pin ->
                 val origin = Offset(centers[i].toPx(), heights[i].toPx())
@@ -53,9 +55,10 @@ private fun Body(words: List<Word>, selected: Int, choose: (Int) -> Unit) {
         }
         bodyPins.indices.forEach { i ->
             Box(Modifier.offset(centers[i] - 24.dp, heights[i] - 24.dp)
-                .size(48.dp).semantics {
+                .size(48.dp).clearAndSetSemantics {
                     contentDescription = words[i].tr
                     this.selected = selected == i
+                    onClick { choose(i); true }
                 }.clickable { choose(i) }, contentAlignment = Alignment.Center) {
                 Surface(
                     shape = CircleShape, modifier = Modifier.size(diameter),
@@ -158,11 +161,18 @@ fun Study.Explore() {
     val words = course.scenes[scene].words
     val word = words[selected]
     var play by rememberSaveable(scene) { mutableStateOf(false) }
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        Box(Modifier.weight(1f)) { Picker(names[scene], names) { scene = it } }
-        TextButton({ zoom = (zoom - .25f).coerceAtLeast(1f) }, enabled = zoom > 1f) { Text("−", fontSize = 22.sp) }
-        Text("${(zoom*100).toInt()} %")
-        TextButton({ zoom = (zoom + .25f).coerceAtMost(2f) }, enabled = zoom < 2f) { Text("+", fontSize = 22.sp) }
+    @OptIn(ExperimentalLayoutApi::class)
+    FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+        Picker(names[scene], names) { scene = it }
+        val less = t("Zoom out", "Verkleinern")
+        val more = t("Zoom in", "Vergrößern")
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            TextButton({ zoom = (zoom - .25f).coerceAtLeast(1f) },
+                Modifier.semantics { contentDescription = less }, enabled = zoom > 1f) { Text("−", fontSize = 22.sp) }
+            Text("${(zoom*100).toInt()} %")
+            TextButton({ zoom = (zoom + .25f).coerceAtMost(2f) },
+                Modifier.semantics { contentDescription = more }, enabled = zoom < 2f) { Text("+", fontSize = 22.sp) }
+        }
     }
     FilterChip(play, { play = !play }, {
         Text(if (play) t("Back to exploring", "Zurück zum Entdecken")

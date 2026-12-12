@@ -14,12 +14,16 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.*
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 import android.os.Bundle
 import android.speech.tts.TextToSpeech
+import android.speech.tts.Voice
+import android.speech.tts.UtteranceProgressListener
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.*
 import androidx.activity.result.contract.ActivityResultContracts.*
@@ -27,6 +31,11 @@ import androidx.activity.viewModels
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.ui.text.font.FontFamily
 import kotlinx.coroutines.delay
+
+fun localTurkishVoice(voices: Set<Voice>?) = voices.orEmpty()
+    .filter { !it.isNetworkConnectionRequired && it.locale.language == "tr" &&
+        TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED !in it.features.orEmpty() }
+    .maxByOrNull { it.quality }
 
 class MainActivity: ComponentActivity() {
     private val study by viewModels<Study>()
@@ -37,9 +46,20 @@ class MainActivity: ComponentActivity() {
         enableEdgeToEdge()
         voice=TextToSpeech(this) { status ->
             if(status==TextToSpeech.SUCCESS) {
-                val local=voice?.voices?.firstOrNull { !it.isNetworkConnectionRequired &&
-                    it.locale.language=="tr" && "notInstalled" !in it.features.orEmpty() }
+                val local=localTurkishVoice(voice?.voices)
                 if(local!=null) available=voice?.setVoice(local)==TextToSpeech.SUCCESS
+                voice?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+                    override fun onStart(id: String?) = Unit
+                    override fun onDone(id: String?) = Unit
+                    @Deprecated("Required for older engines")
+                    override fun onError(id: String?) = runOnUiThread {
+                        if (!isDestroyed) {
+                            available = false
+                            study.say("Turkish audio unavailable. Check your offline voice.",
+                                "Türkische Sprachausgabe nicht verfügbar. Prüfe die Offline-Stimme.")
+                        }
+                    }
+                })
             }
         }
         setContent {
@@ -64,7 +84,7 @@ val Speech=staticCompositionLocalOf<(String)->Unit> { {} }
 val OfflineVoice=staticCompositionLocalOf { false }
 @Composable fun Study.Audio(text: String) {
     val speak=Speech.current
-    IconButton(onClick={speak(text)}) { Icon(Icons.AutoMirrored.Rounded.VolumeUp,t("Listen","Anhören")) }
+    IconButton(onClick={speak(text)}) { Icon(Icons.AutoMirrored.Rounded.VolumeUp,t("Listen to ", "Anhören, ") + text) }
 }
 @Composable fun Panel(content: @Composable ColumnScope.()->Unit) {
     Surface(Modifier.fillMaxWidth(),shape=RoundedCornerShape(22.dp),tonalElevation=1.dp) {
@@ -72,7 +92,7 @@ val OfflineVoice=staticCompositionLocalOf { false }
     }
 }
 @Composable fun Heading(text: String) {
-    Text(text,fontSize=25.sp,lineHeight=31.sp,fontFamily=FontFamily.Serif,fontWeight=FontWeight.Bold)
+    Text(text,Modifier.semantics { heading() },fontSize=25.sp,lineHeight=31.sp,fontFamily=FontFamily.Serif,fontWeight=FontWeight.Bold)
 }
 @Composable fun Label(text: String) {
     Text(text,color=MaterialTheme.colorScheme.primary,fontWeight=FontWeight.Bold,fontSize=13.sp)
@@ -105,11 +125,24 @@ val OfflineVoice=staticCompositionLocalOf { false }
         confirmButton={TextButton({confirm=false; restore.launch(arrayOf("application/json"))}) { Text(t("Choose file","Datei wählen")) }},
         dismissButton={TextButton({confirm=false}) { Text(t("Cancel","Abbrechen")) }})
     BackHandler(settings || placement || page!=0) { settings=false; placement=false; page=0 }
+    val enlarged = LocalDensity.current.fontScale > 1.15f
     Scaffold(bottomBar={
-        NavigationBar {
-            labels.forEachIndexed { i,name ->
-                NavigationBarItem(!settings && !placement && page==i,{ settings=false; placement=false; page=i },
-                    { Icon(icons[i],null) },label={Text(name,maxLines=1,fontSize=11.sp)})
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
+            val wideLabels = enlarged || maxWidth < 350.dp
+            if (wideLabels) {
+                ScrollableTabRow(selectedTabIndex = page, edgePadding = 0.dp,
+                    modifier = Modifier.navigationBarsPadding()) {
+                    labels.forEachIndexed { i, name ->
+                        Tab(!settings && !placement && page == i,
+                            { settings=false; placement=false; page=i },
+                            text = { Text(name) }, icon = { Icon(icons[i], null) })
+                    }
+                }
+            } else NavigationBar {
+                labels.forEachIndexed { i,name ->
+                    NavigationBarItem(!settings && !placement && page==i,{ settings=false; placement=false; page=i },
+                        { Icon(icons[i],null) },label={Text(name,fontSize=11.sp)})
+                }
             }
         }
     }) { inset ->
@@ -123,9 +156,12 @@ val OfflineVoice=staticCompositionLocalOf { false }
                         Image(painterResource(R.drawable.lingo_mark), null, Modifier.size(40.dp).padding(4.dp))
                     }
                     Spacer(Modifier.width(9.dp))
-                    Text("lingo",fontSize=28.sp,fontWeight=FontWeight.Black,color=MaterialTheme.colorScheme.primary)
+                    if (!enlarged) Text("lingo",fontSize=28.sp,fontWeight=FontWeight.Black,color=MaterialTheme.colorScheme.primary)
                     Spacer(Modifier.weight(1f))
-                    TextButton({choose(!german)}) { Text(if(german) "TR  →  DE" else "TR  →  EN") }
+                    val switchLabel=t("Switch to German","Auf Englisch wechseln")
+                    TextButton({choose(!german)}, Modifier.semantics { contentDescription = switchLabel }) {
+                        Text(if(german) "TR  →  DE" else "TR  →  EN")
+                    }
                     IconButton({settings=!settings;placement=false}) { Icon(Icons.Rounded.Settings,t("Settings","Einstellungen")) }
                 }
                 when {

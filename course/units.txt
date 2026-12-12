@@ -1,11 +1,11 @@
 Greetings|Begrüßung
-Sounds|Laute|ç sounds like ch in teaCH. ş sounds like sh. Read çay slowly.|ç klingt wie tsch, ş wie sch. Lies çay langsam.|çay
+Sounds|Laute|ç sounds like ch in teach. ş sounds like sh. Read çay slowly.|ç klingt wie tsch, ş wie sch. Lies çay langsam.|çay
 Greetings|Grüße|Use günaydın in the morning. Merhaba works throughout the day.|Morgens sagt man günaydın. Merhaba passt den ganzen Tag.|Günaydın
 Farewell|Abschied|The person leaving says hoşça kal to a friend. The one staying says güle güle.|Wer geht, sagt zu einem Freund hoşça kal. Wer bleibt, sagt güle güle.|Hoşça kal
 Günaydın! Ben Ece. Sen kimsin?|Good morning! I'm Ece. Who are you?|Guten Morgen! Ich bin Ece. Wer bist du?
 Merhaba! Çay mı? Evet, teşekkürler!|Hello! Tea? Yes, thanks!|Hallo! Tee? Ja, danke!
 İyi akşamlar! Hoşça kal! Güle güle!|Good evening! Goodbye! Bye!|Guten Abend! Mach’s gut! Tschüss!
-Günaydın/good morning/guten Morgen;Ben/I/ich;Ece/Ece/Ece;Sen/you/du;kimsin/who are you/wer bist du/kim+sin;Merhaba/hello/hallo;Çay/tea/Tee;mı/question/Frage;Evet/yes/ja;teşekkürler/thanks/danke;İyi/good/gut;akşamlar/evenings/Abende/akşam+lar;Hoşça/pleasantly/wohl;kal/stay/bleib;Güle/smiling/lächelnd
+Günaydın/good morning/guten Morgen;Ben/I/ich;Ece/Ece/Ece;Sen/you/du;kimsin/who are you/wer bist du/kim+sin;Merhaba/hello/hallo;Çay/tea/Tee;mı/question particle/Fragepartikel;Evet/yes/ja;teşekkürler/thanks/danke;İyi/good/gut;akşamlar/evenings/Abende/akşam+lar;Hoşça/pleasantly/wohl;kal/stay/bleib;Güle/smiling/lächelnd
 #
 Introductions|Vorstellung
 Pronouns|Pronomen|Ben means I, sen means you. O covers he, she and it.|Ben heißt ich, sen heißt du. O steht für er, sie und es.|Ben
@@ -14,7 +14,7 @@ You are|Du bist|Use -sin after e or i. The ending already tells us who is meant.
 Ben Ali. Öğrenciyim. Sen de öğrencisin!|I'm Ali. I'm a student. You're a student too!|Ich bin Ali. Ich bin Student. Du studierst auch!
 O kim? O Ece. Öğretmen.|Who is she? She’s Ece. A teacher.|Wer ist sie? Das ist Ece. Lehrerin.
 Ben doktorum. Sen öğretmensin. Biz arkadaşız.|I’m a doctor. You’re a teacher. We’re friends.|Ich bin Arzt. Du bist Lehrerin. Wir sind befreundet.
-Ali/Ali/Ali;Öğrenciyim/I am a student/ich studiere/öğrenci+y+im;de/too/auch;öğrencisin/you are a student/du studierst/öğrenci+sin;O/he or she/er oder sie;kim/who/wer;Öğretmen/teacher/Lehrkraft;doktorum/I am a doctor/ich bin Arzt/doktor+um;öğretmensin/you teach/du bist Lehrkraft/öğretmen+sin;Biz/we/wir;arkadaşız/we are friends/wir sind Freunde/arkadaş+ız
+Ali/Ali/Ali;Öğrenciyim/I am a student/ich bin Student oder Studentin/öğrenci+y+im;de/too/auch;öğrencisin/you are a student/du bist Student oder Studentin/öğrenci+sin;O/he, she or it/er, sie oder es;kim/who/wer;Öğretmen/teacher/Lehrkraft;doktorum/I am a doctor/ich bin Arzt/doktor+um;öğretmensin/you are a teacher/du bist Lehrkraft/öğretmen+sin;Biz/we/wir;arkadaşız/we are friends/wir sind Freunde/arkadaş+ız
 #
 Everyday objects|Alltagsdinge
 Near and far|Nähe und Ferne|Point to something close with bu. Şu draws attention to something over there.|Bu zeigt auf etwas Nahes. Şu lenkt den Blick auf etwas dort.|Bu
@@ -32,7 +32,7 @@ Under the table|Unter dem Tisch|Mark the table as possessor with -nın. Alt + ı
 Evde bir kedi var. Kedi nerede? Masanın altında!|There’s a cat at home. Where’s the cat? Under the table!|Zu Hause ist eine Katze. Wo ist sie? Unter dem Tisch!
 Kitap masanın üstünde. Kalem nerede? Masanın yanında.|The book is on the table. Where’s the pen? Beside the table.|Das Buch liegt auf dem Tisch. Wo ist der Stift? Neben dem Tisch.
 Evde çay yok. Su var. Su masanın üstünde.|There’s no tea at home. There’s water. It’s on the table.|Zu Hause gibt es keinen Tee. Es gibt Wasser. Es steht auf dem Tisch.
-Evde/at home/zu Hause/ev+de;bir/a/ein;kedi/cat/Katze;var/there is/es gibt;nerede/where/wo/nere+de;Masanın/of the table/des Tisches/masa+nın;altında/under it/darunter/alt+ı+n+da;üstünde/on it/darauf/üst+ü+n+de;yanında/beside it/daneben/yan+ı+n+da;yok/there is no/es gibt kein;Su/water/Wasser;arkasında/behind it/dahinter/arka+sı+n+da;önünde/in front of it/davor/ön+ü+n+de
+Evde/at home/zu Hause/ev+de;bir/one or a/eins oder ein;kedi/cat/Katze;var/there is/es gibt;nerede/where/wo/nere+de;Masanın/of the table/des Tisches/masa+nın;altında/under it/darunter/alt+ı+n+da;üstünde/on it/darauf/üst+ü+n+de;yanında/beside it/daneben/yan+ı+n+da;yok/there is no/es gibt kein;Su/water/Wasser;arkasında/behind it/dahinter/arka+sı+n+da;önünde/in front of it/davor/ön+ü+n+de
 #
 Family|Familie
 My family|Meine Familie|Add -m after a vowel for my. After consonants add a matching vowel before m.|Für mein folgt auf einen Vokal -m. Nach Konsonanten steht davor ein passender Vokal.|annem
@@ -41,7 +41,7 @@ Whose?|Wessen?|Mark both owner and possession. Ali takes -nin and anne takes -si
 Bu annem. Annem doktor. Bu babam. Babam öğretmen.|This is my mum. She’s a doctor. This is my dad. He’s a teacher.|Das ist meine Mutter. Sie ist Ärztin. Das ist mein Vater. Er ist Lehrer.
 Baban nerede? Evde. Annen de evde mi? Evet!|Where’s your dad? At home. Is your mum home too? Yes!|Wo ist dein Vater? Zu Hause. Ist deine Mutter auch da? Ja!
 Ali’nin annesi nerede? Evde yok. Okulda!|Where’s Ali’s mother? She isn’t home. At school!|Wo ist Alis Mutter? Sie ist nicht zu Hause. In der Schule!
-annem/my mother/meine Mutter/anne+m;doktor/doctor/Arzt;babam/my father/mein Vater/baba+m;Baban/your father/dein Vater/baba+n;Annen/your mother/deine Mutter/anne+n;mi/question/Frage;Ali’nin/Ali’s/Alis/Ali+nin;annesi/his mother/seine Mutter/anne+si;Okulda/at school/in der Schule/okul+da
+annem/my mother/meine Mutter/anne+m;doktor/doctor/Arzt;babam/my father/mein Vater/baba+m;Baban/your father/dein Vater/baba+n;Annen/your mother/deine Mutter/anne+n;mi/question particle/Fragepartikel;Ali’nin/Ali’s/Alis/Ali+nin;annesi/his or her mother/seine oder ihre Mutter/anne+si;Okulda/at school/in der Schule/okul+da
 #
 Daily routines|Tagesablauf
 In progress|Verlauf|Put -ıyor, -iyor, -uyor or -üyor after a consonant stem for an ongoing action.|Für laufende Handlungen folgt auf einen Konsonanten -ıyor, -iyor, -uyor oder -üyor.|kalkıyorum
@@ -59,16 +59,16 @@ Requests|Bitten|Add lütfen to soften a request. Put the object before istiyorum
 Bir kilo elma istiyorum. Başka? Su lütfen.|I’d like a kilo of apples. Anything else? Water please.|Ich möchte ein Kilo Äpfel. Sonst noch etwas? Wasser bitte.
 Bu elma kırmızı. Elmayı alıyorum. Teşekkürler!|This apple is red. I’ll take it. Thanks!|Dieser Apfel ist rot. Ich nehme ihn. Danke!
 Çay ne kadar? On lira. İki çay lütfen!|How much is tea? Ten lira. Two teas please!|Was kostet der Tee? Zehn Lira. Zwei Tee bitte!
-kilo/kilo/Kilo;elma/apple/Apfel;istiyorum/I want/ich möchte/iste>ist+iyor+um;Başka/anything else/sonst noch etwas;lütfen/please/bitte;kırmızı/red/rot;Elmayı/the apple/den Apfel/elma+y+ı;alıyorum/I take/ich nehme/al+ıyor+um;kadar/as much/so viel;On/ten/zehn;lira/lira/Lira
+kilo/kilo/Kilo;elma/apple/Apfel;istiyorum/I want/ich möchte/iste>ist+iyor+um;Başka/anything else/sonst noch etwas;lütfen/please/bitte;kırmızı/red/rot;Elmayı/the apple/den Apfel/elma+y+ı;alıyorum/I take/ich nehme/al+ıyor+um;kadar/as much as/so viel wie;On/ten/zehn;lira/lira/Lira
 #
 Around town|Unterwegs
 Destination|Ziel|Add -a or -e for a destination. Use y between vowels.|Für ein Ziel steht -a oder -e. Zwischen Vokalen steht y.|parka
 Origin|Herkunft|Use -dan or -den for movement away. After voiceless consonants use -tan or -ten.|Für die Herkunft steht -dan oder -den. Nach stimmlosen Konsonanten steht -tan oder -ten.|evden
 Directions|Wegbeschreibung|Use the verb stem for a direct instruction to a friend. Put direction first.|Der Verbstamm ist die Aufforderung an eine Person. Die Richtung steht davor.|sağa dön
-Evden çıkıyorum. Parka gidiyorum. Ali parkta.|I’m leaving home. I’m going to the park. Ali is there.|Ich gehe von zu Hause los. Ich gehe zum Park. Ali ist dort.
+Evden çıkıyorum. Parka gidiyorum. Ali parkta.|I’m leaving home. I’m going to the park. Ali is in the park.|Ich gehe von zu Hause los. Ich gehe zum Park. Ali ist im Park.
 Okul nerede? Düz git. Sağa dön. İşte okul!|Where’s the school? Go straight. Turn right. There it is!|Wo ist die Schule? Geradeaus. Rechts abbiegen. Da ist sie!
 Ali okuldan geliyor. Ben eve gidiyorum. Güle güle!|Ali is coming from school. I’m going home. Bye!|Ali kommt aus der Schule. Ich gehe nach Hause. Tschüss!
-Evden/from home/von zu Hause/ev+den;çıkıyorum/I leave/ich gehe hinaus/çık+ıyor+um;Parka/to the park/zum Park/park+a;parkta/in the park/im Park/park+ta;Okul/school/Schule;Düz/straight/geradeaus;git/go/geh;Sağa/to the right/nach rechts/sağ+a;dön/turn/dreh dich;İşte/here is/hier ist;okuldan/from school/von der Schule/okul+dan;eve/homeward/nach Hause/ev+e
+Evden/from home/von zu Hause/ev+den;çıkıyorum/I leave/ich gehe hinaus/çık+ıyor+um;Parka/to the park/zum Park/park+a;parkta/in the park/im Park/park+ta;Okul/school/Schule;Düz/straight/geradeaus;git/go/geh;Sağa/to the right/nach rechts/sağ+a;dön/turn or return/bieg ab oder kehr zurück;İşte/here is or there is/hier ist oder da ist;okuldan/from school/von der Schule/okul+dan;eve/homeward/nach Hause/ev+e
 #
 Body and health|Körper und Gesundheit
 My head|Mein Kopf|For body parts add the personal ending. Baş + ım becomes my head.|Körperteile erhalten eine Besitzendung. Baş + ım bedeutet mein Kopf.|başım
@@ -77,7 +77,7 @@ Description|Beschreibung|Place an adjective after the subject to describe it. No
 Başım ağrıyor. Su içiyorum. Şimdi iyiyim.|My head hurts. I drink water. I’m fine now.|Mein Kopf tut weh. Ich trinke Wasser. Jetzt geht es mir gut.
 Elim ağrıyor. Hangi el? Sağ el.|My hand hurts. Which hand? The right hand.|Meine Hand tut weh. Welche Hand? Die rechte.
 Saçım uzun. Annemin saçı kısa. İkimiz de mutluyuz.|My hair is long. Mum’s hair is short. We’re both happy.|Mein Haar ist lang. Mamas Haar ist kurz. Wir sind beide glücklich.
-Başım/my head/mein Kopf/baş+ım;ağrıyor/hurts/tut weh/ağrı+yor;iyiyim/I am well/mir geht es gut/iyi+y+im;Elim/my hand/meine Hand/el+im;Hangi/which/welche;el/hand/Hand;Sağ/right/rechts;Saçım/my hair/mein Haar/saç+ım;uzun/long/lang;Annemin/my mother’s/meiner Mutter/anne+m+in;saçı/her hair/ihr Haar/saç+ı;kısa/short/kurz;İkimiz/both of us/wir beide/iki+miz;mutluyuz/we are happy/wir sind glücklich/mutlu+y+uz
+Başım/my head/mein Kopf/baş+ım;ağrıyor/hurts/tut weh/ağrı+yor;iyiyim/I am well/mir geht es gut/iyi+y+im;Elim/my hand/meine Hand/el+im;Hangi/which/welche;el/hand/Hand;Sağ/right/rechts;Saçım/my hair/mein Haar/saç+ım;uzun/long/lang;Annemin/my mother’s/meiner Mutter/anne+m+in;saçı/his or her hair/sein oder ihr Haar/saç+ı;kısa/short/kurz;İkimiz/both of us/wir beide/iki+miz;mutluyuz/we are happy/wir sind glücklich/mutlu+y+uz
 #
 Yesterday|Gestern
 Past|Vergangenheit|For a completed event use -dı, -di, -du or -dü. Add -m for I.|Für abgeschlossene Ereignisse steht -dı, -di, -du oder -dü. Für ich folgt -m.|geldim
@@ -86,13 +86,13 @@ We|Wir|Add -k after the past suffix to describe what we did.|Nach der Vergangenh
 Dün parka gittim. Ali geldi. Çay içtik.|I went to the park yesterday. Ali came. We had tea.|Gestern ging ich in den Park. Ali kam. Wir tranken Tee.
 Eve geldim. Kedi yoktu. Kedi neredeydi? Masanın altında!|I came home. The cat was missing. Where was it? Under the table!|Ich kam heim. Die Katze fehlte. Wo war sie? Unter dem Tisch!
 Sabah erken kalktım. Kitap okudum. Sonra uyudum.|I got up early. I read a book. Then I slept.|Ich stand früh auf. Ich las ein Buch. Dann schlief ich.
-Dün/yesterday/gestern;gittim/I went/ich ging/git+ti+m;geldi/came/kam/gel+di;içtik/we drank/wir tranken/iç+ti+k;geldim/I came/ich kam/gel+di+m;yoktu/was absent/fehlte/yok+tu;neredeydi/where was it/wo war es/nere+de+y+di;kalktım/I got up/ich stand auf/kalk+tı+m;okudum/I read (past)/ich las/oku+du+m;Sonra/then/dann;uyudum/I slept/ich schlief/uyu+du+m
+Dün/yesterday/gestern;gittim/I went/ich ging/git+ti+m;geldi/came/kam/gel+di;içtik/we drank/wir tranken/iç+ti+k;geldim/I came/ich kam/gel+di+m;yoktu/was absent/fehlte/yok+tu;neredeydi/where was it/wo war es/nere+de+y+di;kalktım/I got up/ich stand auf/kalk+tı+m;okudum/I read (past)/ich las/oku+du+m;Sonra/then or afterwards/dann oder danach;uyudum/I slept/ich schlief/uyu+du+m
 #
 Travel plans|Reisepläne
 Future|Zukunft|Add -acak or -ecek to the verb stem. After a vowel insert y.|Hänge -acak oder -ecek an den Stamm. Nach Vokalen füge y ein.|gelecek
 I will|Ich werde|Before a vowel ending the k of -ecek softens to ğ.|Vor einer Vokalendung wird k in -ecek zu ğ.|gideceğim
 Together|Zusammen|Use -acağız or -eceğiz to make plans together.|Mit -acağız oder -eceğiz plant ihr gemeinsam.|gezeceğiz
-Yarın Ankara’ya gideceğim. Ali de gelecek. Gezeceğiz!|Tomorrow I’ll go to Ankara. Ali will come too. We’ll explore!|Morgen fahre ich nach Ankara. Ali kommt auch. Wir gehen auf Erkundung!
+Yarın Ankara’ya gideceğim. Ali de gelecek. Gezeceğiz!|Tomorrow I’ll go to Ankara. Ali will come too. We’ll explore!|Morgen fahre ich nach Ankara. Ali kommt auch. Wir erkunden die Gegend!
 Sabah erken kalkacağım. Otobüse bineceğim. Sonra uyuyacağım.|I’ll get up early. I’ll board the bus. Then I’ll sleep.|Ich werde früh aufstehen. Ich steige in den Bus. Dann schlafe ich.
 Ece gelecek mi? Evet! Birlikte çay içeceğiz.|Will Ece come? Yes! We’ll drink tea together.|Kommt Ece? Ja! Wir werden zusammen Tee trinken.
 Yarın/tomorrow/morgen;Ankara’ya/to Ankara/nach Ankara/Ankara+y+a;gideceğim/I will go/ich werde fahren/git>gid+eceğ+im;gelecek/will come/wird kommen/gel+ecek;Gezeceğiz/we will explore/wir werden erkunden/gez+eceğ+iz;kalkacağım/I will get up/ich werde aufstehen/kalk+acağ+ım;Otobüse/onto the bus/in den Bus/otobüs+e;bineceğim/I will board/ich werde einsteigen/bin+eceğ+im;uyuyacağım/I will sleep/ich werde schlafen/uyu+y+acağ+ım;Birlikte/together/zusammen;içeceğiz/we will drink/wir werden trinken/iç+eceğ+iz
@@ -104,4 +104,4 @@ Questions|Fragen|Write the question particle separately. In the aorist attach th
 Her sabah çay içerim. Kahve içmem. Ya sen?|I drink tea every morning. I don’t drink coffee. And you?|Jeden Morgen trinke ich Tee. Kaffee trinke ich nicht. Und du?
 Kahve sever misin? Evet, severim. Ama şimdi çay istiyorum.|Do you like coffee? Yes, I do. But now I want tea.|Magst du Kaffee? Ja. Aber jetzt möchte ich Tee.
 Ali erken kalkar. Ben geç kalkarım. Birlikte kahvaltı yaparız.|Ali gets up early. I get up late. We have breakfast together.|Ali steht früh auf. Ich stehe spät auf. Wir frühstücken zusammen.
-Her/every/jeden;içerim/I drink regularly/ich trinke regelmäßig/iç+er+im;Kahve/coffee/Kaffee;içmem/I don’t drink/ich trinke nicht/iç+me+m;Ya/and what about/und;sever/likes/mag/sev+er;misin/question for you/Frage an dich/mi+sin;severim/I like/ich mag/sev+er+im;kalkar/gets up/steht auf/kalk+ar;geç/late/spät;kalkarım/I get up/ich stehe auf/kalk+ar+ım;kahvaltı/breakfast/Frühstück;yaparız/we do/wir machen/yap+ar+ız
+Her/every/jeden;içerim/I drink regularly/ich trinke regelmäßig/iç+er+im;Kahve/coffee/Kaffee;içmem/I don’t drink/ich trinke nicht/iç+me+m;Ya/what about/und was ist mit;sever/likes/mag/sev+er;misin/question for you/Frage an dich/mi+sin;severim/I like/ich mag/sev+er+im;kalkar/gets up/steht auf/kalk+ar;geç/late/spät;kalkarım/I get up/ich stehe auf/kalk+ar+ım;kahvaltı/breakfast/Frühstück;yaparız/we do/wir machen/yap+ar+ız

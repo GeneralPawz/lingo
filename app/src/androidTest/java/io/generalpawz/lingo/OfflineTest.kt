@@ -21,6 +21,10 @@ class OfflineTest {
         assertTrue(course.search("Ankara'ya").any { it.tr == "Ankara’ya" })
         assertTrue(course.search("git").any { it.tr == "gidiyorum" })
         assertTrue(course.words.values.all { it.root.key() in course.words })
+        assertEquals("she",course.contextual("O",4).en)
+        assertEquals("Ärztin",course.contextual("doktor",12).de)
+        assertEquals("wie viel",course.contextual("ne kadar",20).de)
+        assertEquals("kommen",course.words.getValue(course.contextual("geliyor",16).root).de)
         assertEquals(12, course.grammar.size)
         course.grammar.forEach { topic ->
             assertEquals(2, topic.examples.size)

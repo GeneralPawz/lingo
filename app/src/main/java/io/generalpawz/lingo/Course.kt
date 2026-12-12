@@ -20,6 +20,13 @@ class Course(source: String) {
     private val data = JSONObject(source).also { require(it.getInt("version") == 1) }
     val grammar = codec.decodeFromString<List<GrammarTopic>>(data.getJSONArray("grammar").toString())
     val checks = codec.decodeFromString<List<StoryCheck>>(data.getJSONArray("checks").toString())
+    private val context = codec.decodeFromString<List<Map<String,List<String>>>>(data.getJSONArray("context").toString())
+    fun contextual(text: String, story: Int): Word {
+        val base = lookup(text)
+        val pair = context[story][text.key()] ?: return base
+        return base.copy(en = pair.first(), de = pair.last())
+    }
+    fun hasMeaning(text: String, story: Int) = text.key() in words || text.key() in context[story]
     val words = data.getJSONObject("words").let { map ->
         map.keys().asSequence().associateWith { key ->
             val w = map.getJSONArray(key).strings()

@@ -12,9 +12,20 @@ android {
         applicationId = "io.generalpawz.lingo"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "1.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+    buildTypes {
+        release {
+            // The original ID is already in use by debug builds on learner devices.
+            applicationIdSuffix = ".turkish"
+        }
+        debug {
+            if (providers.gradleProperty("lingoQa").orNull == "true") {
+                applicationIdSuffix = ".qa"
+            }
+        }
     }
     buildFeatures { compose = true }
     compileOptions {

@@ -1,5 +1,8 @@
 .tools/
 .codex-attachments/
+.signing/
+*.p12
+*.pfx
 .gradle/
 .kotlin/
 .idea/

@@ -35,6 +35,16 @@ data class Progress(val cards: List<Card> = emptyList(), val unit: Int = 0, val 
                     val understood: Set<Int> = emptySet()) {
     fun knownWords() = cards.filter { (it.history.lastOrNull()?.grade ?: 0) >= 3 }
         .map { it.tr.key() }.toSet()
+    // Older versions keyed cards by stem. Keep the existing ID and schedule
+    // when the learner saves that same form again, but separate other forms.
+    fun savedForm(word: Word) = cards.firstOrNull {
+        (it.id == word.root || it.id.startsWith("tr:")) && it.tr.key() == word.tr.key()
+    }
+    fun saveForm(word: Word, context: String): Progress {
+        val example = listOf(word.tr, context).filter { it.isNotBlank() }.distinct().joinToString(" · ")
+        val card = savedForm(word) ?: Card("tr:" + java.util.UUID.randomUUID(), word.tr, word.en, word.de)
+        return put(card.copy(examples = (card.examples + example).distinct()))
+    }
     fun recordGrammar(id: Int, correct: Boolean) = if (correct)
         copy(grammarDone = grammarDone + id, grammarRetry = grammarRetry - id)
     else copy(grammarRetry = grammarRetry + id, grammarDone = grammarDone - id)
@@ -110,13 +120,10 @@ class Study(private val app: Application): AndroidViewModel(app) {
         }
     }
     fun save(w: Word, context: String) {
-        val old=p.cards.find { it.id==w.root }
-        val example=listOf(w.tr,context).filter { it.isNotBlank() }.distinct().joinToString(" · ")
-        val card=old ?: Card(w.root,w.tr,w.en,w.de)
-        update(p.put(card.copy(examples=(card.examples+example).distinct())))
+        update(p.saveForm(w, context))
         say("Saved to cards","Gespeichert")
     }
-    fun transfer(uri: Uri, restore: Boolean) {
+    fun transfer(uri: Uri, restore: Boolean): Job =
         viewModelScope.launch {
             val current=Backup(1,german,p)
             try {
@@ -138,5 +145,4 @@ class Study(private val app: Application): AndroidViewModel(app) {
                 say("Done","Fertig")
             } catch(e: Exception) { say("Could not process file","Dateifehler") }
         }
-    }
 }

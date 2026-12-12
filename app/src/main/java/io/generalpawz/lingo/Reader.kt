@@ -7,6 +7,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.semantics.*
 
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -19,8 +20,10 @@ fun Study.Reader(learn: () -> Unit) {
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         unit.stories.indices.forEach { i ->
             val id = index * 3 + i
+            val description = t("Story ", "Text ") + (i+1) + if (id in p.read) t(", read", ", gelesen") else ""
             FilterChip(id == p.story, { update(p.copy(story = id, position = 0)) },
-                { Text("${i+1}" + if (id in p.read) " ✓" else "") })
+                modifier = Modifier.semantics { contentDescription = description },
+                label = { Text("${i+1}" + if (id in p.read) " ✓" else "") })
         }
     }
     var gloss by rememberSaveable { mutableStateOf(false) }
@@ -50,7 +53,7 @@ fun Study.Reader(learn: () -> Unit) {
     Panel {
         FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
             tokens.forEachIndexed { i, token ->
-                val word = course.lookup(clean(token))
+                val word = course.contextual(clean(token), p.story)
                 Surface(onClick = {
                     if (extend && i in start..lastWord) {
                         end = i
@@ -59,7 +62,7 @@ fun Study.Reader(learn: () -> Unit) {
                         update(p.copy(position = i))
                     }
                     extend = false
-                }, shape = MaterialTheme.shapes.small,
+                }, modifier = Modifier.semantics { selected = i in start..end }, shape = MaterialTheme.shapes.small,
                     color = if (i in start..end) MaterialTheme.colorScheme.secondaryContainer
                             else androidx.compose.ui.graphics.Color.Transparent) {
                     Column(Modifier.defaultMinSize(48.dp, 48.dp).padding(6.dp),
@@ -87,10 +90,10 @@ fun Study.Reader(learn: () -> Unit) {
         }
     }
     val phrase = tokens.slice(start..end.coerceIn(start, lastWord)).joinToString(" ") { clean(it) }
-    val word = if (phrase == clean(sentence) && phrase.key() !in course.words) Word(phrase,
+    val word = if (phrase == clean(sentence) && !course.hasMeaning(phrase,p.story)) Word(phrase,
         story[1].split(boundary)[sentenceIndex], story[2].split(boundary)[sentenceIndex])
-        else course.lookup(phrase)
-    if (' ' in phrase && phrase != clean(sentence) && phrase.key() !in course.words) {
+        else course.contextual(phrase, p.story)
+    if (' ' in phrase && phrase != clean(sentence) && !course.hasMeaning(phrase,p.story)) {
         Label(t("Word by word", "Wort für Wort"))
     }
     Entry(word, sentence)

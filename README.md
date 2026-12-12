@@ -15,6 +15,27 @@ python tools/check.py
 
 On macOS or Linux use `./gradlew` and `python3`. The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`. Installation and connected tests require an authorized Android 8.0 or newer device or emulator.
 
+## Device verification
+
+Use the isolated QA build for tests that edit cards, language and progress. Run the following in PowerShell with a single authorized, unlocked device. If ADB lists two connections to the same phone, set `ANDROID_SERIAL` to one of them first. Keep the screen on. Use a disposable QA package, since these tests replace its test data.
+
+```powershell
+python -m unittest discover -s tools -p 'test_*.py'
+.\gradlew.bat -PlingoQa=true assembleDebug assembleDebugAndroidTest
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+$runner = 'io.generalpawz.lingo.qa.test/androidx.test.runner.AndroidJUnitRunner'
+foreach ($language in @('en','de')) {
+    foreach ($phase in @('write','read')) {
+        adb shell am force-stop io.generalpawz.lingo.qa
+        adb shell am instrument -w -e class io.generalpawz.lingo.RestartTest -e phase $phase -e language $language $runner
+    }
+    adb shell am instrument -w -r -e language $language $runner
+}
+```
+
+Inspect the raw instrumentation status for failures and skips. The audio synthesis test requires a locally installed Turkish voice. The missing-voice test exercises a translation fallback. The manually dispatched Android workflow uses a disposable emulator with airplane mode enabled, mobile data disabled and Wi-Fi off. The developer build uses `io.generalpawz.lingo` and production uses `io.generalpawz.lingo.turkish`. Back up progress in Settings before moving between them. The QA and regular debug jobs use the same output filenames, so rebuild without `-PlingoQa=true` before installing the regular debug app.
+
 ## Offline walkthrough
 
 1. Open Lingo in airplane mode and choose English. Open Learn → Grammar. Tap each sentence to compare its parts, expand “Why it works”, then try a wrong answer and type a correction. After all three questions, check the topic picker for a check mark. Use “See it in a story” to jump to the relevant word. Lessons and Words remain available alongside Grammar.
@@ -36,6 +57,8 @@ Edit UTF-8 files under `course/`. In `units.txt`, separate units with a line con
 Separate vocabulary entries with semicolons. Each entry uses `Turkish/English/German` with an optional fourth field for morphology such as `git>gid+iyor+um`. Define story tokens in the same or an earlier unit. The first definition of a Turkish key supplies its shared meaning. Put extra vocabulary in `vocabulary.txt`, one line per unit. In `scenes.txt`, keep vocabulary in the same order as the corresponding regions in `Explore.kt`.
 
 Add missing dictionary stems in `stems.txt`. Each unit needs at least 50 distinct vocabulary keys and 30 eligible practice words. Keep `comprehension.txt` in story order. Each line contains a truth value (1 or 0), the one-based supporting sentence number, an English claim and a German claim, separated by pipes.
+
+Use `context.txt` for word or phrase meanings specific to a story. Each line contains the one-based story number, the phrase as used in the story, and its English and German meanings, separated by pipes. The compiler checks that the phrase occurs there. Shared glossary entries must agree across files. The checked-in `progress-v1.json` pins lesson examples, story text and exercise prompts to existing learner progress. A new ordering needs a migration and a new reference map.
 
 Use one ten-line block in `grammar.txt` per unit, separated by a line containing `#`. Keep the topic and practice question order stable because progress uses the question index within each unit.
 
