@@ -1,0 +1,25 @@
+al/take or buy/nehmen oder kaufen
+başla/start/anfangen
+bekle/wait/warten
+bin/board/einsteigen
+bitir/finish/beenden
+dinle/listen/zuhören
+gel/come/kommen
+gez/explore/erkunden
+gör/see/sehen
+iste/want/wollen
+izle/watch/anschauen
+iç/drink/trinken
+kalk/get up/aufstehen
+koş/run/laufen
+mutlu/happy/glücklich
+nere/what place/welcher Ort
+oyna/play/spielen
+sev/like or love/mögen oder lieben
+uyu/sleep/schlafen
+ver/give/geben
+yap/do or make/machen
+yaz/write/schreiben
+ye/eat/essen
+çalış/work/arbeiten
+çık/go out/hinausgehen

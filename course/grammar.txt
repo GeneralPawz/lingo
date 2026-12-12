@@ -1,0 +1,131 @@
+Yes or no?|Ja oder nein?|mı
+Ask a question by placing mı, mi, mu or mü after the part you want to check.|Setze mı, mi, mu oder mü hinter den Teil, nach dem du fragst.
+Bu [çay mı]?|Is this tea?|Ist das Tee?|tea+question|Tee+Frage
+Bu [süt mü]?|Is this milk?|Ist das Milch?|milk+question|Milch+Frage
+The last vowel before the question particle decides its sound. First check whether that vowel is in the front or back group. Then check whether your lips are rounded. This four-way pattern returns in many endings.|Der letzte Vokal vor der Fragepartikel bestimmt ihren Klang. Prüfe zuerst, ob er zur vorderen oder hinteren Gruppe gehört. Achte dann darauf, ob deine Lippen gerundet sind. Dieses Vierermuster begegnet dir bei vielen Endungen.
+a, ı → mı · çay mı?;e, i → mi · kahve mi?;o, u → mu · su mu?;ö, ü → mü · süt mü?
+Write the particle separately. In Öğrenci misin? the ending for “you” attaches to mi. Compare Öğrencisin. You are a student.|Schreibe die Partikel getrennt. In Öğrenci misin? hängt die Endung für „du“ an mi. Vergleiche Öğrencisin. Du bist Student.
+Bu su ___?|mu|mi|mı|Is this water?|Ist das Wasser?|The u in su is rounded and back, so use mu.|Das u in su ist gerundet und hinten, also passt mu.
+Bu kahve ___?|mi|mü|mı|Is this coffee?|Ist das Kaffee?|The last vowel is e. Ignore the earlier a.|Der letzte Vokal ist e. Das a davor spielt keine Rolle.
+İyi ___?|misin|mısın|musun|Are you well?|Geht es dir gut?|İyi ends in i. Add the “you” ending to mi to get misin.|İyi endet auf i. Mit der Endung für „du“ wird mi zu misin.
+#
+Saying who you are|Sagen, wer du bist|öğrenciyim
+In the present, a personal ending on a noun or adjective can do the work of “am” or “are”.|Im Präsens übernimmt eine Personalendung am Nomen oder Adjektiv die Aufgabe von „bin“ oder „bist“.
+Ben [öğrenci+y+im].|I’m a student.|Ich bin Student.|student+link+I am|Student+Bindelaut+ich bin
+Sen [öğrenci+sin].|You’re a student.|Du bist Student.|student+you are|Student+du bist
+Start with the noun. For “I am”, choose ım, im, um or üm by the last vowel. If the noun ends in a vowel, insert y to keep the vowels apart. For “you are”, the s already separates them. The pronoun adds emphasis or contrast.|Beginne mit dem Nomen. Für „ich bin“ wählst du je nach letztem Vokal ım, im, um oder üm. Endet das Nomen auf einen Vokal, trennt ein y die beiden Vokale. Bei „du bist“ übernimmt das s diese Aufgabe. Das Pronomen dient der Betonung oder dem Gegensatz.
+ben → öğrenciyim;sen → öğrencisin;o → öğrenci;biz → öğrenciyiz;siz → öğrencisiniz;onlar → öğrenci / öğrenciler
+For a negative statement put the ending on değil. Öğrenci değilim means “I’m not a student”. In a question it moves to the question particle, as in Öğrenci miyim?|Bei der Verneinung trägt değil die Endung. Öğrenci değilim heißt „Ich bin kein Student“. In einer Frage wandert sie zur Fragepartikel, etwa in Öğrenci miyim?
+Ben doktor___.|um|yum|im|I’m a doctor.|Ich bin Arzt.|The last o selects u. Doktor ends in a consonant, so add um directly.|Das letzte o verlangt u. Doktor endet auf einen Konsonanten, also folgt direkt um.
+Sen öğrenci___.|sin|ysin|sın|You’re a student.|Du bist Student.|The i selects sin. The s already separates the vowels.|Das i verlangt sin. Das s trennt bereits die Vokale.
+Ben öğretmen ___.|değilim|değilsin|değil|I’m not a teacher.|Ich bin kein Lehrer.|Put the first-person ending im on değil.|Hänge die Endung im für die erste Person an değil.
+#
+Plurals and vowel harmony|Plural und Vokalharmonie|kitaplar
+Look at the last vowel to choose between the plural endings lar and ler.|Der letzte Vokal entscheidet zwischen den Pluralendungen lar und ler.
+[Kitap+lar] burada.|The books are here.|Die Bücher sind hier.|book+plural|Buch+Mehrzahl
+[Kalem+ler] burada.|The pens are here.|Die Stifte sind hier.|pen+plural|Stift+Mehrzahl
+This is two-way harmony. Only the front or back group matters. Rounding makes no difference. In a chain of endings, each new ending takes its cue from the closest vowel before it.|Das ist die kleine Vokalharmonie. Nur die vordere oder hintere Gruppe zählt. Die Rundung spielt keine Rolle. In einer Kette von Endungen richtet sich jede nach dem nächsten Vokal vor ihr.
+a, ı, o, u → -lar;e, i, ö, ü → -ler;okul → okullar → okullarım;gül → güller → güllerim
+A count already signals quantity. Say iki kitap for two books. Compare Kitaplar yeni, where no number specifies the quantity.|Eine Zahl gibt die Menge schon an. Zwei Bücher heißt iki kitap. Vergleiche Kitaplar yeni, wo keine Zahl die Menge angibt.
+Çocuk___ parkta.|lar|ler|lur|The children are in the park.|Die Kinder sind im Park.|The last u selects lar. There is no rounded plural ending.|Das letzte u verlangt lar. Eine gerundete Pluralendung gibt es nicht.
+Göz___ mavi.|ler|lar|lür|The eyes are blue.|Die Augen sind blau.|Ö belongs to the front group, so choose ler.|Ö gehört zur vorderen Gruppe, also passt ler.
+İki ___ var.|kitap|kitaplar|kitabı|There are two books.|Es gibt zwei Bücher.|İki already counts the books. Leave kitap in the singular.|İki zählt die Bücher bereits. Lass kitap im Singular.
+#
+Where things are|Wo etwas ist|evde
+Attach a location ending to a place. Use var or yok to say what is present or missing there.|Hänge eine Ortsendung an den Ort. Mit var oder yok sagst du, was dort vorhanden ist oder fehlt.
+[Ev+de] bir kedi var.|There’s a cat at home.|Zu Hause ist eine Katze.|home+at|Haus+in
+[Park+ta] kedi yok.|There’s no cat in the park.|Im Park ist keine Katze.|park+in|Park+in
+The locative answers nerede? Choose a or e by vowel harmony. Then inspect the very last sound. After ç, f, h, k, p, s, ş or t, use t instead of d. These are separate decisions.|Der Lokativ antwortet auf nerede? Wähle a oder e nach der Vokalharmonie. Prüfe dann den letzten Laut. Nach ç, f, h, k, p, s, ş oder t steht t statt d. Das sind zwei getrennte Entscheidungen.
+oda + da → odada;ev + de → evde;park + ta → parkta;iş + te → işte
+Evde means “at home”. Ev de means “the house too”. The separate word de or da means “also” and never changes to te or ta.|Evde heißt „zu Hause“. Ev de heißt „auch das Haus“. Das getrennte Wort de oder da bedeutet „auch“ und wird nie zu te oder ta.
+Ali okul___.|da|ta|de|Ali is at school.|Ali ist in der Schule.|The u selects a and the voiced l allows d.|Das u verlangt a und das stimmhafte l erlaubt d.
+Ece iş___.|te|de|ta|Ece is at work.|Ece ist bei der Arbeit.|İ selects e and the final ş changes d to t.|İ verlangt e und das letzte ş macht aus d ein t.
+Evde su ___.|yok|var|değil|There’s no water at home.|Zu Hause gibt es kein Wasser.|Use yok for absence. Değil negates an identity or description.|Für Abwesenheit steht yok. Değil verneint eine Zuordnung oder Eigenschaft.
+#
+Who owns it?|Wem gehört es?|annem
+The ending on the thing tells you who it belongs to. Listen for the difference between m and n.|Die Endung am Gegenstand verrät, wem er gehört. Achte auf den Unterschied zwischen m und n.
+[Anne+m] doktor.|My mother is a doctor.|Meine Mutter ist Ärztin.|mother+my|Mutter+mein
+[Anne+n] doktor.|Your mother is a doctor.|Deine Mutter ist Ärztin.|mother+your|Mutter+dein
+After a consonant, insert a vowel before m or n. It follows four-way harmony. To name the owner, put the genitive ending on the owner and a possessive ending on the item. Ali’nin annesi literally pairs “of Ali” with “his mother”.|Nach einem Konsonanten steht vor m oder n ein Vokal nach der großen Vokalharmonie. Nennst du den Besitzer, erhält er die Genitivendung und das Bezugswort eine Besitzendung. Ali’nin annesi verbindet wörtlich „von Ali“ mit „seine Mutter“.
+benim → annem / evim;senin → annen / evin;onun → annesi / evi;bizim → annemiz / evimiz;sizin → anneniz / eviniz
+In annesi the s joins the two vowels. If a case ending follows this third-person possessive, use n before the case ending. Annesine means “to his or her mother”.|In annesi verbindet s die beiden Vokale. Folgt auf diese Besitzendung der dritten Person eine Fallendung, steht davor n. Annesine heißt „zu seiner oder ihrer Mutter“.
+Baba___ evde.|m|ım|sı|My father is at home.|Mein Vater ist zu Hause.|Baba already ends in a vowel. Add just m for “my”.|Baba endet bereits auf einen Vokal. Für „mein“ reicht m.
+Senin ev___ nerede?|in|im|i|Where is your house?|Wo ist dein Haus?|Senin needs the second-person ending. Ev ends in a consonant and e selects i.|Zu senin gehört die zweite Person. Ev endet auf einen Konsonanten und e verlangt i.
+Ali’nin anne___ burada.|si|i|m|Ali’s mother is here.|Alis Mutter ist hier.|The named owner takes the genitive. Anne takes the third-person ending si after its final vowel.|Der Besitzer steht im Genitiv. Anne erhält nach dem letzten Vokal die Endung si der dritten Person.
+#
+Actions in progress|Was gerade passiert|gelmiyor
+Use the form with yor to describe what is happening now. Listen for the small change that makes it negative.|Mit der Form auf yor beschreibst du, was gerade passiert. Achte auf die kleine Veränderung bei der Verneinung.
+Şimdi [gel+iyor+um].|I’m coming now.|Ich komme jetzt.|come+ongoing+I|kommen+Verlauf+ich
+Şimdi [gel+m+iyor+um].|I’m not coming now.|Ich komme jetzt nicht.|come+negative+ongoing+I|kommen+Verneinung+Verlauf+ich
+Remove mek or mak from the infinitive to find the stem. After a consonant, choose ı, i, u or ü before yor. The o of yor stays fixed, so the first-person ending that follows is always um. Negation comes before the tense marker.|Streiche mek oder mak vom Infinitiv, um den Stamm zu finden. Nach einem Konsonanten wählst du ı, i, u oder ü vor yor. Das o in yor bleibt gleich, daher folgt für die erste Person immer um. Die Verneinung steht vor dem Zeitzeichen.
+bak → bakıyorum;gel → geliyorum;oku → okuyorum;gör → görüyorum;gelme → gelmiyorum
+A stem ending in a or e often changes before yor. Bekle becomes bekliyor. Some consonants also change, as in git → gidiyor.|Ein Stamm auf a oder e verändert sich oft vor yor. Aus bekle wird bekliyor. Auch manche Konsonanten wechseln, etwa bei git → gidiyor.
+Çay iç___.|iyorum|ıyorum|iyorm|I’m drinking tea.|Ich trinke gerade Tee.|İç takes iyor. The fixed o in yor selects um for “I”.|An iç tritt iyor. Das feste o in yor verlangt um für „ich“.
+Ali gel___.|miyor|iyor|miyorsun|Ali isn’t coming.|Ali kommt nicht.|The negative m precedes iyor. Ali needs no extra person ending.|Das verneinende m steht vor iyor. Für Ali braucht man keine weitere Personalendung.
+Şimdi eve ___.|gidiyorum|gitiyorum|gidiyor|I’m going home now.|Ich gehe jetzt nach Hause.|Git changes to gid before iyor. Add um for the speaker.|Git wird vor iyor zu gid. Für die sprechende Person folgt um.
+#
+Which object?|Welches Objekt?|elmayı
+Compare buying apples in general with buying a particular apple. The object ending changes what your listener understands.|Vergleiche den Kauf von Äpfeln allgemein mit dem Kauf eines bestimmten Apfels. Die Objektendung verändert die Bedeutung.
+[Elma] alıyorum.|I’m buying apples.|Ich kaufe Äpfel.|apple|Apfel
+[Elma+y+ı] alıyorum.|I’m buying the apple.|Ich kaufe den Apfel.|apple+link+specific object|Apfel+Bindelaut+Akkusativ
+A specific direct object usually takes the accusative. Its vowel follows four-way harmony. Insert y after a vowel. A bare, nonspecific object normally sits immediately before the verb. It can refer to one or more things.|Ein konkretes direktes Objekt steht meist im Akkusativ. Sein Vokal folgt der großen Vokalharmonie. Nach einem Vokal tritt y dazwischen. Ein unbestimmtes Objekt ohne Endung steht meist direkt vor dem Verb. Es kann ein oder mehrere Dinge bezeichnen.
+çay → çayı;ev → evi;su → suyu;üzüm → üzümü;kitap → kitabı
+Bir does not rule out the accusative. Bir kitap arıyorum means I’m looking for a book. Bir kitabı arıyorum means I have a particular book in mind.|Bir schließt den Akkusativ nicht aus. Bir kitap arıyorum heißt, ich suche ein Buch. Bei Bir kitabı arıyorum habe ich ein bestimmtes Buch im Sinn.
+Elma___ istiyorum.|yı|ı|ya|I want the apple.|Ich möchte den Apfel.|Elma ends in a vowel. Insert y, then use ı after a.|Elma endet auf einen Vokal. Füge y ein, dann folgt nach a ein ı.
+___ okuyorum.|Kitabı|Kitap|Kitaba|I’m reading the book.|Ich lese das Buch.|The specific book takes ı. The final p in kitap softens to b before this vowel.|Das bestimmte Buch erhält ı. Das p in kitap wird vor diesem Vokal zu b.
+Bir kilo ___ alıyorum.|elma|elmaları|elmaya|I’m buying a kilo of apples.|Ich kaufe ein Kilo Äpfel.|A general quantity takes a bare singular noun here.|Für diese allgemeine Mengenangabe steht das Nomen ohne Endung im Singular.
+#
+To, at and from|Wohin, wo und woher|parka
+The place stays the same. Change its ending to show a destination, a location or a starting point.|Der Ort bleibt gleich. Die Endung zeigt Ziel, Standort oder Ausgangspunkt.
+[Park+a] gidiyorum.|I’m going to the park.|Ich gehe zum Park.|park+to|Park+Ziel
+[Park+tan] geliyorum.|I’m coming from the park.|Ich komme aus dem Park.|park+from|Park+Herkunft
+Ask nereye for a destination, nerede for a location and nereden for an origin. All three use two-way harmony. The d in the last two endings changes to t after ç, f, h, k, p, s, ş or t.|Frage mit nereye nach dem Ziel, mit nerede nach dem Ort und mit nereden nach der Herkunft. Alle drei folgen der kleinen Vokalharmonie. Das d in den letzten beiden Endungen wird nach ç, f, h, k, p, s, ş oder t zu t.
+nereye? → eve / parka / odaya;nerede? → evde / parkta / odada;nereden? → evden / parktan / odadan
+After a vowel the destination ending needs a linking y, as in odaya. Proper names keep the apostrophe in writing, as in Ankara’ya.|Nach einem Vokal braucht die Zielendung ein y, etwa in odaya. Bei Eigennamen steht im Schriftbild ein Apostroph, etwa in Ankara’ya.
+Okul___ gidiyorum.|a|da|dan|I’m going to school.|Ich gehe zur Schule.|School is the destination. The u selects a.|Die Schule ist das Ziel. Das u verlangt a.
+Park___ bir kedi var.|ta|tan|da|There’s a cat in the park.|Im Park ist eine Katze.|The location ending starts with t after k.|Die Ortsendung beginnt nach k mit t.
+Oda___ çıkıyorum.|dan|ya|da|I’m leaving the room.|Ich verlasse das Zimmer.|The room is the starting point. Use dan after a.|Das Zimmer ist der Ausgangspunkt. Nach a steht dan.
+#
+Describing the body|Den Körper beschreiben|başım
+The body part is the subject. Mark whose it is, then say what it looks like or how it feels.|Der Körperteil ist das Subjekt. Markiere, wem er gehört, und beschreibe dann sein Aussehen oder wie er sich anfühlt.
+[Baş+ım] ağrıyor.|My head hurts.|Mein Kopf tut weh.|head+my|Kopf+mein
+[El+im] ağrıyor.|My hand hurts.|Meine Hand tut weh.|hand+my|Hand+mein
+The ending on the body part marks the owner. The verb agrees with the body part, so ağrıyor stays in the third person. For a description, put the adjective after the subject. No separate word for “is” is needed in an ordinary present statement.|Die Endung am Körperteil bezeichnet den Besitzer. Das Verb richtet sich nach dem Körperteil, daher bleibt ağrıyor in der dritten Person. Bei einer Beschreibung steht das Adjektiv nach dem Subjekt. Ein eigenes Wort für „ist“ entfällt in einer einfachen Aussage im Präsens.
+baş → başım;el → elim;kol → kolum;göz → gözüm
+Compare uzun saç, “long hair”, with Saçım uzun, “my hair is long”. Before the noun, uzun is part of a phrase. After the subject, it completes the statement.|Vergleiche uzun saç, „langes Haar“, mit Saçım uzun, „mein Haar ist lang“. Vor dem Nomen gehört uzun zur Wortgruppe. Nach dem Subjekt vervollständigt es die Aussage.
+Göz___ ağrıyor.|üm|im|um|My eye hurts.|Mein Auge tut weh.|Ö is front and rounded, so the possessive vowel is ü.|Ö ist vorne und gerundet, daher steht in der Besitzendung ü.
+Başım ___.|ağrıyor|ağrıyorum|ağrıyorsun|My head hurts.|Mein Kopf tut weh.|Başım is the subject. The m already tells us whose head it is.|Başım ist das Subjekt. Das m zeigt bereits, wessen Kopf es ist.
+___ uzun.|Saçım|Saçın|Saçı|My hair is long.|Mein Haar ist lang.|Choose the first-person possessive ım. Uzun is the predicate.|Wähle die Besitzendung ım der ersten Person. Uzun ist das Prädikat.
+#
+Telling a past event|Von Vergangenem erzählen|gittim
+Build a completed event in three steps. Start with the verb stem, add the past ending and finish with the person.|Baue eine abgeschlossene Handlung in drei Schritten. Auf den Verbstamm folgen die Vergangenheitsendung und die Person.
+Dün [gel+di+m].|I came yesterday.|Ich kam gestern.|come+past+I|kommen+Vergangenheit+ich
+Dün [git+ti+k].|We went yesterday.|Wir sind gestern gegangen.|go+past+we|gehen+Vergangenheit+wir
+The past marker combines two choices. Use t after ç, f, h, k, p, s, ş or t and d elsewhere. Then choose ı, i, u or ü by the last vowel. This past form often reports events the speaker presents as established facts.|Die Vergangenheitsendung verbindet zwei Entscheidungen. Nach ç, f, h, k, p, s, ş oder t steht t, sonst d. Wähle dann ı, i, u oder ü nach dem letzten Vokal. Mit dieser Form werden Ereignisse oft als feststehende Tatsachen erzählt.
+ben → geldim;sen → geldin;o → geldi;biz → geldik;siz → geldiniz;onlar → geldiler
+In a past question the person stays on the verb. Geldin mi? means “Did you come?” Compare Geliyor musun?, where the person attaches to the question particle.|In einer Frage mit dieser Vergangenheitsform bleibt die Person am Verb. Geldin mi? heißt „Bist du gekommen?“ Vergleiche Geliyor musun?, wo die Person an der Fragepartikel hängt.
+Dün git___.|tim|dim|tım|I went yesterday.|Ich bin gestern gegangen.|Git ends in t, so the past begins with t too. Both t sounds are written.|Git endet auf t, daher beginnt auch die Endung mit t. Beide werden geschrieben.
+Çay iç___.|tik|dik|tim|We drank tea.|Wir haben Tee getrunken.|Ç selects t, i selects i, and k marks “we”.|Ç verlangt t, i verlangt i und k steht für „wir“.
+Dün ___ mi?|geldin|geldi|geliyorsun|Did you come yesterday?|Bist du gestern gekommen?|Keep the n for “you” on the past verb before mi.|Das n für „du“ bleibt vor mi am Verb in der Vergangenheit.
+#
+Talking about plans|Über Pläne sprechen|gelecek
+Use acak or ecek for the future. Watch what happens to the final k when you add a personal ending.|Für die Zukunft steht acak oder ecek. Beobachte, wie sich das letzte k vor einer Personalendung verändert.
+Ali yarın [gel+ecek].|Ali will come tomorrow.|Ali kommt morgen.|come+future|kommen+Zukunft
+Yarın [gel+eceğ+im].|I’ll come tomorrow.|Ich komme morgen.|come+future+I|kommen+Zukunft+ich
+Choose acak or ecek by two-way harmony. Insert y after a vowel, as in okuyacak. The final k softens to ğ before a vowel in the first person singular and plural. It remains k before s.|Wähle acak oder ecek nach der kleinen Vokalharmonie. Nach einem Vokal tritt y hinzu, wie in okuyacak. Vor dem Vokal der ersten Person Singular und Plural wird das letzte k zu ğ. Vor s bleibt k stehen.
+ben → geleceğim;sen → geleceksin;o → gelecek;biz → geleceğiz;siz → geleceksiniz;onlar → gelecekler
+Gideceğim contains two changes. Git becomes gid before the vowel in ecek. Then ecek becomes eceğ before im. In the question Gelecek miyim? the k stays because the next word begins with m.|In gideceğim geschehen zwei Wechsel. Git wird vor dem Vokal von ecek zu gid. Dann wird ecek vor im zu eceğ. In Gelecek miyim? bleibt das k, da das nächste Wort mit m beginnt.
+Yarın gel___.|eceğiz|ecekiz|eceğim|We’ll come tomorrow.|Wir kommen morgen.|The ending iz means “we”. Its initial vowel changes k to ğ.|Die Endung iz bedeutet „wir“. Ihr Anfangsvokal verwandelt k in ğ.
+Sen kitap oku___.|yacaksın|acaksın|yacağım|You’ll read a book.|Du wirst ein Buch lesen.|Insert y after u. The s of sın leaves k unchanged.|Nach u steht y. Vor dem s von sın bleibt das k erhalten.
+Yarın Ankara’ya ___.|gideceğim|giteceğim|gideceksin|I’ll go to Ankara tomorrow.|Ich fahre morgen nach Ankara.|Git becomes gid and ecek becomes eceğ before im.|Git wird zu gid und ecek wird vor im zu eceğ.
+#
+Habits and preferences|Gewohnheiten und Vorlieben|içerim
+The aorist describes a habit or general tendency. Compare what you usually do with what you are doing right now.|Der Aorist beschreibt eine Gewohnheit oder allgemeine Neigung. Vergleiche, was du gewöhnlich tust, mit dem, was du gerade machst.
+Her sabah çay [iç+er+im].|I drink tea every morning.|Ich trinke jeden Morgen Tee.|drink+habit+I|trinken+Gewohnheit+ich
+Şimdi çay [iç+iyor+um].|I’m drinking tea now.|Ich trinke gerade Tee.|drink+ongoing+I|trinken+Verlauf+ich
+After a vowel add r. Many one-syllable stems ending in a consonant take ar or er. Longer consonant-final stems usually take ır, ir, ur or ür. Learn common exceptions such as gel → gelir and al → alır with the stem.|Nach einem Vokal folgt r. Viele einsilbige Stämme auf einen Konsonanten erhalten ar oder er. Längere Stämme auf einen Konsonanten erhalten meist ır, ir, ur oder ür. Lerne häufige Ausnahmen wie gel → gelir und al → alır zusammen mit dem Stamm.
+oku → okur;bak → bakar;iç → içer;çalış → çalışır;gel → gelir;al → alır
+Negatives change by person. Compare içmem, içmezsin, içmez and içmeyiz. The z disappears in the first person. In a positive question, move the person onto the question particle, as in Çay içer misin?|Die Verneinung hängt von der Person ab. Vergleiche içmem, içmezsin, içmez und içmeyiz. In der ersten Person entfällt das z. In der positiven Frage tritt die Person an die Fragepartikel, etwa in Çay içer misin?
+Her sabah erken kalk___.|arım|ırım|acağım|I get up early every morning.|Ich stehe jeden Morgen früh auf.|Kalk takes ar in the aorist. Then add ım for “I”.|Kalk erhält im Aorist ar. Danach folgt ım für „ich“.
+Ben kahve iç___.|mem|mezim|mez|I don’t drink coffee.|Ich trinke keinen Kaffee.|The first-person negative drops z. Combine iç, me and m.|In der verneinten ersten Person entfällt z. Verbinde iç, me und m.
+Çay sever ___?|misin|mısın|mi|Do you like tea?|Magst du Tee?|The e in sever selects mi. Add sin to ask one person informally.|Das e in sever verlangt mi. Mit sin fragst du eine Person, die du duzt.

@@ -1,0 +1,36 @@
+1|2|The speaker is Ece.|Ece spricht.
+0|2|The drink offered is coffee.|Es wird Kaffee angeboten.
+0|1|The greeting is for the morning.|Die Begrüßung passt zum Morgen.
+1|3|Both people are students.|Beide Personen studieren.
+0|3|Ece is a doctor.|Ece ist Ärztin.
+1|2|The listener is a teacher.|Die angesprochene Person unterrichtet.
+0|2|The nearby object is a notebook.|Der Gegenstand hier ist ein Heft.
+1|2|The pens are blue.|Die Stifte sind blau.
+1|2|The nearby book is old.|Das Buch hier ist alt.
+0|3|The cat is on the table.|Die Katze ist auf dem Tisch.
+1|3|The pen is beside the table.|Der Stift liegt neben dem Tisch.
+0|1|There is tea at home.|Zu Hause gibt es Tee.
+1|2|The speaker’s mother is a doctor.|Die Mutter der sprechenden Person ist Ärztin.
+1|2|The father is at home.|Der Vater ist zu Hause.
+0|3|Ali’s mother is at home.|Alis Mutter ist zu Hause.
+1|3|The speaker is going to school.|Die Person geht zur Schule.
+0|2|Ece is coming too.|Ece kommt auch.
+1|3|The cat is sleeping.|Die Katze schläft.
+0|1|The order is for two kilos of apples.|Es werden zwei Kilo Äpfel bestellt.
+1|1|The apple is red.|Der Apfel ist rot.
+0|2|One tea costs twenty lira.|Ein Tee kostet zwanzig Lira.
+1|3|Ali is in the park.|Ali ist im Park.
+0|3|The directions say to turn left.|Man soll links abbiegen.
+0|1|Ali is coming from the park.|Ali kommt aus dem Park.
+1|1|The speaker has a headache.|Die Person hat Kopfschmerzen.
+0|3|The left hand hurts.|Die linke Hand tut weh.
+1|2|The mother has short hair.|Die Mutter hat kurze Haare.
+1|3|They drank tea together.|Sie haben zusammen Tee getrunken.
+0|4|The cat was behind the table.|Die Katze war hinter dem Tisch.
+1|2|The speaker read a book before sleeping.|Die Person hat vor dem Schlafen ein Buch gelesen.
+0|1|The trip to Ankara was yesterday.|Die Fahrt nach Ankara war gestern.
+1|2|The speaker plans to take the bus.|Die Person will mit dem Bus fahren.
+1|3|They plan to drink tea together.|Sie wollen zusammen Tee trinken.
+0|2|The speaker drinks coffee regularly.|Die Person trinkt regelmäßig Kaffee.
+1|3|The speaker wants tea now.|Die Person möchte jetzt Tee.
+0|1|Ali gets up late.|Ali steht spät auf.

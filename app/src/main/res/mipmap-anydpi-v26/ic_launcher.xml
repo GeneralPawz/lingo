@@ -1,0 +1,6 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/lingo_green" />
+    <foreground>
+        <inset android:drawable="@drawable/lingo_mark" android:inset="18%" />
+    </foreground>
+</adaptive-icon>
